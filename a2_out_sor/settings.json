@@ -1,0 +1,37 @@
+{
+ "rates": {
+  "cBase": 12.8421,
+  "cEarth": 5.32404,
+  "cStruct": 0.7903,
+  "cGrade": 192.632,
+  "cHard": 1926.32,
+  "mAnn": 0.2568,
+  "rho": 2.2578,
+  "rEv": 0.2984,
+  "cClose": 0.0995,
+  "cUser": 0.0642,
+  "kUserGrade": 5.0,
+  "traffic": 1.0,
+  "disc": 0.08,
+  "years": 30,
+  "_unit": "Rs million; SOR 2020 rates and HP memoranda 2020-2026; see a2/a2_sor_rates.py. Entries marked ASSUMED-RATIO keep the placeholder ratio to cBase and are not sourced.",
+  "_assumed_ratio": [
+   "cGrade",
+   "cHard",
+   "mAnn",
+   "cClose",
+   "cUser"
+  ],
+  "_calibration": {
+   "m3_per_earthwork_index_unit": 22650.7,
+   "regression_r2": 0.905,
+   "mean_hazard_real_roads": 0.5013,
+   "claimed_loss_Rs_M_per_km_year": 0.3377,
+   "rho_lower_variant": 0.3319
+  }
+ },
+ "scenario": null,
+ "rain_delta_logit": 0.0,
+ "exposure_used": true,
+ "note": "Rates are placeholders in relative units; only ratios are meaningful."
+}

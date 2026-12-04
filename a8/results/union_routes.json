@@ -1,0 +1,74 @@
+{
+ "median_jaccard_by_route": {
+  "Access-first": 1.0,
+  "Bypass settlements": 1.0,
+  "Environment-first": 1.0,
+  "Flood-averse": 1.0,
+  "Hand-set": 0.93,
+  "Learned (A1)": 1.0,
+  "Risk-averse": 0.741,
+  "Shortest": 1.0
+ },
+ "median_jaccard_all": 1.0,
+ "median_length_ratio_union_over_inv": 1.0,
+ "share_routes_less_hazardous_than_real_inventory_map": {
+  "Access-first": 0.4166666666666667,
+  "Bypass settlements": 0.4166666666666667,
+  "Environment-first": 0.4166666666666667,
+  "Flood-averse": 0.4166666666666667,
+  "Hand-set": 0.5,
+  "Learned (A1)": 0.4166666666666667,
+  "Risk-averse": 0.5,
+  "Shortest": 0.5
+ },
+ "share_routes_less_hazardous_than_real_union_map": {
+  "Access-first": 1.0,
+  "Bypass settlements": 1.0,
+  "Environment-first": 1.0,
+  "Flood-averse": 1.0,
+  "Hand-set": 1.0,
+  "Learned (A1)": 0.9166666666666666,
+  "Risk-averse": 1.0,
+  "Shortest": 1.0
+ },
+ "median_haz_ratio_to_real_inventory_map": {
+  "Access-first": 1.0116874257345407,
+  "Bypass settlements": 1.0086295973417587,
+  "Environment-first": 1.014266850665623,
+  "Flood-averse": 1.007987825509145,
+  "Hand-set": 0.9907093871453931,
+  "Learned (A1)": 1.0124833752268305,
+  "Risk-averse": 0.9904893270067092,
+  "Shortest": 1.0003699979047997
+ },
+ "median_haz_ratio_to_real_union_map": {
+  "Access-first": 0.7981932322344824,
+  "Bypass settlements": 0.7818007972219514,
+  "Environment-first": 0.786365525002314,
+  "Flood-averse": 0.8076882917068012,
+  "Hand-set": 0.7026077226701929,
+  "Learned (A1)": 0.7868672809264482,
+  "Risk-averse": 0.7236207347201723,
+  "Shortest": 0.8220084423572067
+ },
+ "median_cost_ratio_to_real_inventory_routes": {
+  "Access-first": 0.6311866414849348,
+  "Bypass settlements": 0.678122635604141,
+  "Environment-first": 0.648194858184673,
+  "Flood-averse": 0.6328075640240959,
+  "Hand-set": 0.643602704258184,
+  "Learned (A1)": 0.6310061905287644,
+  "Risk-averse": 0.6016386973056016,
+  "Shortest": 0.5792508883047356
+ },
+ "median_cost_ratio_to_real_union_routes": {
+  "Access-first": 0.6311866414849348,
+  "Bypass settlements": 0.678122635604141,
+  "Environment-first": 0.648194858184673,
+  "Flood-averse": 0.6328075640240959,
+  "Hand-set": 0.6725557797813033,
+  "Learned (A1)": 0.6310061905287644,
+  "Risk-averse": 0.6164137031756753,
+  "Shortest": 0.5792508883047356
+ }
+}

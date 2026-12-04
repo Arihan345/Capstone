@@ -1,0 +1,149 @@
+id,group,factor,measure,basis,status,note
+F001,Terrain,Elevation,DEM height,landslide susceptibility practice,USED,Copernicus GLO-30; hazard model and router
+F002,Terrain,Slope angle,degrees from DEM,landslide susceptibility practice,USED,"hazard model, router grade penalty"
+F003,Terrain,Aspect (sin),slope direction,landslide susceptibility practice,USED,hazard model
+F004,Terrain,Aspect (cos),slope direction,landslide susceptibility practice,USED,hazard model
+F005,Terrain,Plan curvature,DEM second derivative,landslide susceptibility practice,USED,hazard model
+F006,Terrain,Profile curvature,DEM second derivative,landslide susceptibility practice,USED,hazard model
+F007,Terrain,Total curvature,DEM second derivative,landslide susceptibility practice,USED,hazard model
+F008,Terrain,Terrain ruggedness (TRI),local elevation variation,landslide susceptibility practice,USED,hazard model
+F009,Terrain,Topographic position (TPI),cell vs 17-cell mean,landslide susceptibility practice,USED,"hazard model, ridge and valley cost"
+F010,Terrain,Relative relief,range in 17-cell window,landslide susceptibility practice,USED,"hazard model, router"
+F011,Terrain,Ridge indicator,TPI upper tail,"Pushak, Hare, Lucet 2016",USED,router cost
+F012,Terrain,Valley indicator,TPI lower tail,"Pushak, Hare, Lucet 2016",USED,router cost
+F013,Terrain,Topographic wetness index,ln(a/tan b),landslide susceptibility practice,USED,hazard model
+F014,Terrain,Stream power index,a x tan b,landslide susceptibility practice,USED,hazard model
+F015,Terrain,Flow accumulation,D8 upslope cells,landslide susceptibility practice,USED,"hazard model, flood index"
+F016,Terrain,Height above nearest drainage,HAND,Reichenbach et al. 2018 (landslide susceptibility review),USED,flood screening index
+F017,Terrain,Cross-slope at the road,slope across the alignment,IRC SP:48 Hill Road Manual,USED,earthwork and wall indices
+F018,Terrain,Gully and ravine depth,13x13 closing minus DEM,IRC SP:48 Hill Road Manual,USED,gully-span charge in the router
+F019,Terrain,Slope length,distance to ridge along flow,Reichenbach et al. 2018 (landslide susceptibility review),FREE,derivable from DEM
+F020,Terrain,Slope shape (convex/concave),curvature classes,Reichenbach et al. 2018 (landslide susceptibility review),FREE,derivable from DEM
+F021,Terrain,Terrain roughness at road scale,std of slope in 150 m,IRC SP:48 Hill Road Manual,FREE,derivable from DEM
+F022,Terrain,Insolation,solar radiation model,Reichenbach et al. 2018 (landslide susceptibility review),FREE,derivable from DEM
+F023,Terrain,Distance to ridge line,cells to TPI crest,"Pushak, Hare, Lucet 2016",FREE,derivable from DEM
+F024,Terrain,Landform class,Jasiewicz geomorphons,Reichenbach et al. 2018 (landslide susceptibility review),FREE,derivable from DEM
+F025,Design,Ruling gradient,max sustained grade,IRC SP:48 Hill Road Manual,USED,hard grade 10 percent in the router
+F026,Design,Design gradient for lengthening,8 percent,IRC SP:48 Hill Road Manual,USED,edge lengthening
+F027,Design,Maximum gradient over 90 m,smoothed window,IRC SP:48 Hill Road Manual,USED,A8 route metrics
+F028,Design,Hairpin count,switchbacks at 6 percent,IRC SP:48 Hill Road Manual,USED,A8 and A7 geometry
+F029,Design,Hairpin density per km,count / length,IRC SP:48 Hill Road Manual,USED,A8
+F030,Design,Development length,road length / straight line,Jha and Schonfeld (highway alignment optimisation),USED,A7 geometry
+F031,Design,Minimum curve radius,from path geometry,IRC 73 rural geometric design,USED,"A7 geometry, benchmarked on real roads"
+F032,Design,Bends per km,turns over 45 degrees,Jha and Schonfeld (highway alignment optimisation),USED,A1 metrics
+F033,Design,Cumulative ascent and descent,sum of climbs,Jha and Schonfeld (highway alignment optimisation),USED,A8 metrics
+F034,Design,Share of length above 13 percent,grade exceedance,IRC SP:48 Hill Road Manual,USED,A8
+F035,Design,Sight distance,stopping and overtaking,IRC 73 rural geometric design,AGENCY,needs road-level survey
+F036,Design,Superelevation and widening on curves,by radius,IRC SP:48 Hill Road Manual,AGENCY,design stage detail
+F037,Design,Carriageway width class,"single, intermediate, two lane",IRC 73 rural geometric design,AGENCY,"policy choice, not data"
+F038,Design,Vertical curve length,by grade change,IRC 73 rural geometric design,AGENCY,design stage detail
+F039,Design,Hairpin layout feasibility,terrain bench width,IRC SP:48 Hill Road Manual,AGENCY,needs survey
+F040,Construction,Cut volume per km,cross-section from cross-slope,IRC SP:48 Hill Road Manual,USED,A2 and A8 cost
+F041,Construction,Fill volume per km,cross-section,IRC SP:48 Hill Road Manual,USED,A2
+F042,Construction,Retaining wall length,where cross-slope > 35 deg,IRC SP:48 Hill Road Manual,USED,A7 hazards
+F043,Construction,Cross-drainage structures,stream crossings,IRC SP:48 Hill Road Manual,USED,A8
+F044,Construction,Bridge candidates,stream and gully spans,"Pushak, Hare, Lucet 2016",USED,A7 engineering
+F045,Construction,Tunnel candidates,ridge spurs,Jha and Schonfeld (highway alignment optimisation),USED,A7 engineering
+F046,Construction,Bypass candidates,settlement avoidance,Jha and Schonfeld (highway alignment optimisation),USED,A7 engineering
+F047,Construction,Stream crossing count,cells crossing streams,"Pushak, Hare, Lucet 2016",USED,router crossing penalty
+F048,Construction,Rock versus soil excavation split,by geology,IRC SP:48 Hill Road Manual,AGENCY,needs rock-mass data
+F049,Construction,Blasting restrictions,near buildings,IRC SP:48 Hill Road Manual,FREE,OSM buildings give distance
+F050,Construction,Borrow and quarry availability,material haul,IRC SP:48 Hill Road Manual,AGENCY,needs survey
+F051,Construction,Haul distance for materials,to nearest quarry,IRC SP:48 Hill Road Manual,AGENCY,needs quarry locations
+F052,Construction,Workable months per year,12 - snow months - monsoon,IRC SP:48 Hill Road Manual,USED,A7 hazards
+F053,Construction,Access for construction plant,distance to existing road,Jha and Schonfeld (highway alignment optimisation),FREE,"OSM roads in hand, derivable"
+F054,Construction,Labour and camp availability,distance to settlements,Jha and Schonfeld (highway alignment optimisation),FREE,"OSM places, derivable"
+F055,Construction,Bioengineering and slope protection need,by slope and soil,IRC SP:48 Hill Road Manual,AGENCY,design stage
+F056,Slope hazard,Landslide susceptibility,random forest on 14 terrain features,Reichenbach et al. 2018 (landslide susceptibility review),USED,held-out per quadrant
+F057,Slope hazard,Past landslide density,kernel on inventory,Reichenbach et al. 2018 (landslide susceptibility review),USED,hazard training labels
+F058,Slope hazard,Dated landslide events,NASA GLC and HMA catalogue,Reichenbach et al. 2018 (landslide susceptibility review),USED,A3 rain thresholds
+F059,Slope hazard,Rainfall-triggered shift,logit shift by event rain,Reichenbach et al. 2018 (landslide susceptibility review),USED,A3
+F060,Slope hazard,Landslide cost per km,hazard x exposure x repair,IRC SP:48 Hill Road Manual,USED,A2 lifecycle
+F061,Slope hazard,Rockfall exposure,steep cells within 100 m,IRC SP:48 Hill Road Manual,USED,A7 hazards
+F062,Slope hazard,Avalanche start zones,non-forest 28-55 degree slope above 2600 m,IRC SP:48 Hill Road Manual,USED,"A7 hazards, terrain only"
+F063,Slope hazard,Debris flow potential,channel slope and catchment,Reichenbach et al. 2018 (landslide susceptibility review),FREE,derivable from DEM
+F064,Slope hazard,Landslide scars from imagery,Sentinel-2 change detection,Reichenbach et al. 2018 (landslide susceptibility review),FREE,"open data, not downloaded"
+F065,Slope hazard,Landslide inventory by polygon,mapped extents,Reichenbach et al. 2018 (landslide susceptibility review),HAVE,"HMA polygons in hand, not used"
+F066,Slope hazard,Landslide runout,empirical reach,Reichenbach et al. 2018 (landslide susceptibility review),FREE,derivable from DEM
+F067,Slope hazard,Slope stability factor of safety,geotechnical model,Reichenbach et al. 2018 (landslide susceptibility review),AGENCY,needs soil strength
+F068,Slope hazard,Past road damage and closures,"PWD, SDMA records",IRC SP:48 Hill Road Manual,AGENCY,"missing, needed for hindcast"
+F069,Slope hazard,Road-cut instability history,local records,IRC SP:48 Hill Road Manual,AGENCY,needs agency data
+F070,Geology,Lithology,GLiM first-level class,Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,"admission test, +0.007 AUC, not admitted"
+F071,Geology,Distance to faults,GEM active faults,Reichenbach et al. 2018 (landslide susceptibility review),HAVE,"context only, not priced"
+F072,Geology,Fault density,faults per area,Reichenbach et al. 2018 (landslide susceptibility review),FREE,"derivable, extract is sparse"
+F073,Geology,Lineament density,from DEM or imagery,Reichenbach et al. 2018 (landslide susceptibility review),FREE,derivable
+F074,Geology,Rock weathering grade,field mapping,Reichenbach et al. 2018 (landslide susceptibility review),AGENCY,needs survey
+F075,Geology,Bedding and joint orientation vs slope,structural data,Reichenbach et al. 2018 (landslide susceptibility review),AGENCY,needs GSI maps
+F076,Geology,Soil depth and bearing capacity,geotechnical,IRC SP:48 Hill Road Manual,AGENCY,needs boreholes
+F077,Geology,Soil clay 0-5 cm,"SoilGrids 250 m, g/kg",Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,"admission test, soil block of 6 layers, +0.016 AUC, below seed spread"
+F078,Geology,Soil clay 15-30 cm,"SoilGrids 250 m, g/kg",Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,"admission test, soil block of 6 layers, +0.016 AUC, below seed spread"
+F079,Geology,Soil sand 0-5 cm,"SoilGrids 250 m, g/kg",Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,"admission test, soil block of 6 layers, +0.016 AUC, below seed spread"
+F080,Geology,Soil sand 15-30 cm,"SoilGrids 250 m, g/kg",Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,"admission test, soil block of 6 layers, +0.016 AUC, below seed spread"
+F081,Geology,Soil coarse fragments 0-5 cm,"SoilGrids 250 m, cm3/dm3",Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,"admission test, soil block of 6 layers, +0.016 AUC, below seed spread"
+F082,Geology,Soil coarse fragments 15-30 cm,"SoilGrids 250 m, cm3/dm3",Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,"admission test, soil block of 6 layers, +0.016 AUC, below seed spread"
+F083,Geology,Depth to bedrock,SoilGrids,Reichenbach et al. 2018 (landslide susceptibility review),FREE,"open data, not downloaded or tested"
+F084,Geology,Seismic zone,IS 1893 zone V,IS 1893,USED,"context, does not separate alignments"
+F085,Geology,Peak ground acceleration,hazard map,IS 1893,FREE,"open map, not downloaded"
+F086,Geology,Liquefaction susceptibility,soil and water table,IS 1893,AGENCY,needs geotechnical data
+F087,Hydrology,Distance to streams,exp(-d/200 m),landslide susceptibility practice,USED,router and hazard
+F088,Hydrology,Drainage density,stream length per area,landslide susceptibility practice,FREE,derivable from DEM
+F089,Hydrology,Flood screening index,"HAND, accumulation, slope, TWI",Reichenbach et al. 2018 (landslide susceptibility review),USED,A7 flood
+F090,Hydrology,Permanent surface water,JRC occurrence,Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,"admission test, +0.014 AUC, not admitted"
+F091,Hydrology,Flood scenario stage,scaled by rainfall scenario,IRC SP:48 Hill Road Manual,USED,A7 scenarios
+F092,Hydrology,Catchment area at crossings,upslope area,IRC SP:48 Hill Road Manual,FREE,derivable from DEM
+F093,Hydrology,Design discharge at crossings,rational or regional method,IRC SP:48 Hill Road Manual,AGENCY,needs rainfall intensity and runoff data
+F094,Hydrology,River bank erosion,channel migration,Reichenbach et al. 2018 (landslide susceptibility review),AGENCY,needs imagery history
+F095,Hydrology,Groundwater and springs,"wells, seeps",IRC SP:48 Hill Road Manual,AGENCY,needs survey
+F096,Hydrology,Glacial lake outburst exposure,lake inventory,IRC SP:48 Hill Road Manual,AGENCY,inventory not available to the sandbox
+F097,Climate,Rainfall: same day,"ln(1 + mm), ERA5 0.25 degree",Reichenbach et al. 2018 (landslide susceptibility review),USED,A3 rain coupling
+F098,Climate,Rainfall: previous day,"ln(1 + mm), ERA5 0.25 degree",Reichenbach et al. 2018 (landslide susceptibility review),USED,A3 rain coupling
+F099,Climate,Rainfall: 3-day total,"ln(1 + mm), ERA5 0.25 degree",Reichenbach et al. 2018 (landslide susceptibility review),USED,A3 rain coupling
+F100,Climate,Rainfall: 7-day total,"ln(1 + mm), ERA5 0.25 degree",Reichenbach et al. 2018 (landslide susceptibility review),USED,A3 rain coupling
+F101,Climate,Rainfall: 14-day total,"ln(1 + mm), ERA5 0.25 degree",Reichenbach et al. 2018 (landslide susceptibility review),USED,A3 rain coupling
+F102,Climate,Rainfall: 30-day total,"ln(1 + mm), ERA5 0.25 degree",Reichenbach et al. 2018 (landslide susceptibility review),USED,A3 rain coupling
+F103,Climate,Season term: cosine of day of year,annual harmonic,Reichenbach et al. 2018 (landslide susceptibility review),USED,A3 rain coupling
+F104,Climate,Season term: sine of day of year,annual harmonic,Reichenbach et al. 2018 (landslide susceptibility review),USED,A3 rain coupling
+F105,Climate,Monsoon rainfall scenarios,"p90, p95, p99 stage scales",Reichenbach et al. 2018 (landslide susceptibility review),USED,A7 scenarios
+F106,Climate,2050 rainfall change,CMIP6 ensemble ratio 1.092,Reichenbach et al. 2018 (landslide susceptibility review),USED,"A9, six NEX-GDDP models"
+F107,Climate,Event rainfall at landslides,ERA5 daily,Reichenbach et al. 2018 (landslide susceptibility review),USED,A3
+F108,Climate,Snow cover months,"clip((z-1800)/350, 0, 8)",IRC SP:48 Hill Road Manual,USED,"A7, terrain proxy"
+F109,Climate,Observed snow cover,MODIS snow cover,IRC SP:48 Hill Road Manual,FREE,"open data, not downloaded"
+F110,Climate,Freeze-thaw cycles,temperature series,IRC SP:48 Hill Road Manual,FREE,"ERA5, not downloaded"
+F111,Climate,Extreme rain duration,multi-day totals,Reichenbach et al. 2018 (landslide susceptibility review),FREE,"CMIP6 wk95 computed, not used in routing"
+F112,Climate,Temperature trend,CMIP6,Reichenbach et al. 2018 (landslide susceptibility review),FREE,open data
+F113,Environment,Land cover: tree cover,"WorldCover 2021 class 10, 30 m",Reichenbach et al. 2018 (landslide susceptibility review),USED,router cost; hazard test no
+F114,Environment,Land cover: shrubland,"WorldCover 2021 class 20, 30 m",Reichenbach et al. 2018 (landslide susceptibility review),USED,router cost; hazard test no
+F115,Environment,Land cover: grassland,"WorldCover 2021 class 30, 30 m",Reichenbach et al. 2018 (landslide susceptibility review),USED,router cost; hazard test no
+F116,Environment,Land cover: cropland,"WorldCover 2021 class 40, 30 m",Reichenbach et al. 2018 (landslide susceptibility review),USED,router cost; hazard test no
+F117,Environment,Land cover: built-up,"WorldCover 2021 class 50, 30 m",Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,hazard test no; excluded from the router (marks the road surface itself)
+F118,Environment,Land cover: bare ground,"WorldCover 2021 class 60, 30 m",Reichenbach et al. 2018 (landslide susceptibility review),TESTED-NO,hazard test no; excluded from the router (marks the road surface itself)
+F119,Environment,Land cover: water,"WorldCover 2021 class 80, 30 m",Reichenbach et al. 2018 (landslide susceptibility review),USED,router cost; hazard test no
+F120,Environment,Land cover: herbaceous wetland,"WorldCover 2021 class 90, 30 m",Reichenbach et al. 2018 (landslide susceptibility review),USED,router cost; hazard test no
+F121,Environment,Environment indicator,"forest, water, built-up share",IRC SP:48 Hill Road Manual,USED,A7 env
+F122,Environment,Tree cover loss along route,tree cells crossed,IRC SP:48 Hill Road Manual,USED,A7 env
+F123,Environment,Vegetation index (NDVI),Sentinel-2,Reichenbach et al. 2018 (landslide susceptibility review),FREE,"open data, not downloaded"
+F124,Environment,Forest reserve and protected area crossing,boundaries,IRC SP:48 Hill Road Manual,AGENCY,boundaries not obtained
+F125,Environment,Wildlife corridors,habitat maps,IRC SP:48 Hill Road Manual,AGENCY,needs agency data
+F126,Environment,Wetlands and water bodies,mapped extent,IRC SP:48 Hill Road Manual,HAVE,JRC and WorldCover water
+F127,Environment,Carbon and tree-felling cost,tree counts,IRC SP:48 Hill Road Manual,AGENCY,needs forest survey
+F128,Environment,Heritage and religious sites,mapped points,IRC SP:48 Hill Road Manual,FREE,partial in OSM
+F129,Environment,Air and noise impact,traffic model,IRC SP:48 Hill Road Manual,AGENCY,needs traffic forecast
+F130,Social,Population served,WorldPop 100 m within 1 km,Jha and Schonfeld (highway alignment optimisation),USED,A6 and A7 access objective
+F131,Social,Buildings near the road,OSM footprints,Jha and Schonfeld (highway alignment optimisation),USED,A2 exposure weight
+F132,Social,"Hospitals, schools, places",OSM points,Jha and Schonfeld (highway alignment optimisation),USED,A2 exposure
+F133,Social,Settlement bypass or connection,distance to places,Jha and Schonfeld (highway alignment optimisation),USED,A7 bypass candidates
+F134,Social,Detour and closure resilience,alternative route length,Jha and Schonfeld (highway alignment optimisation),USED,"A7 network, traffic proxy"
+F135,Social,Traffic volume,counts,IRC 73 rural geometric design,AGENCY,"proxy only, no counts"
+F136,Social,Land acquisition cost,parcel values,Jha and Schonfeld (highway alignment optimisation),AGENCY,needs revenue records
+F137,Social,Land ownership and forest clearance,parcels,Jha and Schonfeld (highway alignment optimisation),AGENCY,needs cadastral data
+F138,Social,Households displaced,building footprint overlap,Jha and Schonfeld (highway alignment optimisation),FREE,derivable from OSM buildings
+F139,Social,Tourism and economic activity,points of interest,Jha and Schonfeld (highway alignment optimisation),FREE,partial in OSM
+F140,Social,Stakeholder weights,five AHP sets,Jha and Schonfeld (highway alignment optimisation),USED,"A6 and A7, placeholder judgements"
+F141,Cost,Construction cost,reference rates,IRC SP:48 Hill Road Manual,USED,NH-510 placeholders
+F142,Cost,Maintenance cost,per km per year,IRC SP:48 Hill Road Manual,USED,A2 lifecycle
+F143,Cost,User cost,vehicle operating and time,Jha and Schonfeld (highway alignment optimisation),USED,A2 lifecycle
+F144,Cost,Closure cost,detour and delay,Jha and Schonfeld (highway alignment optimisation),USED,A2 lifecycle
+F145,Cost,Discount rate and horizon,present value,Jha and Schonfeld (highway alignment optimisation),USED,A2 lifecycle
+F146,Cost,Hardening cost,protection to cut hazard,IRC SP:48 Hill Road Manual,USED,"A9, upper bound"
+F147,Cost,HP PWD schedule of rates,local rates,IRC SP:48 Hill Road Manual,AGENCY,"missing, needed to replace placeholders"
+F148,Cost,Climate hazard weight,10x on extreme day,Reichenbach et al. 2018 (landslide susceptibility review),USED,A8 Climate-robust router

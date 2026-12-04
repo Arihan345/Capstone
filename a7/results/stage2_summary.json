@@ -1,0 +1,14 @@
+{
+ "n": 18,
+ "share_cost_improved": 0.0,
+ "share_landslide_risk_improved": 0.9444444444444444,
+ "share_flood_exposure_improved": 1.0,
+ "share_closure_resilience_improved": 0.2222222222222222,
+ "share_environment_improved": 0.8888888888888888,
+ "median_dev_s1": 0.0,
+ "median_dev_s2": 10.688368776769483,
+ "median_rmin_s1": 9.9249138387151,
+ "median_rmin_s2": 8.603409007856538,
+ "median_cost_ratio": 1.362978664698065,
+ "median_len_ratio": 0.9568621067247409
+}

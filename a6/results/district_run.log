@@ -1,0 +1,51 @@
+districts with outlines: 12 ['Bilaspur', 'Chamba', 'Hamirpur', 'Kangra', 'Kinnaur', 'Kullu', 'Lahaul and Spiti', 'Mandi', 'Shimla', 'Sirmaur', 'Solan', 'Una']
+[   28s] N32E076: grid (3739, 3183), 701 recorded landslides, 2.7% edge fill masked, elevation p1-p99 440-5494 m
+[   55s] N31_E076: grid (3738, 3216), 1291 recorded landslides, 2.7% edge fill masked, elevation p1-p99 250-2013 m
+[   85s] N31_E077: grid (3767, 3251), 1647 recorded landslides, 4.4% edge fill masked, elevation p1-p99 910-5402 m
+[  112s] N30_E077: grid (3766, 3281), 1453 recorded landslides, 4.2% edge fill masked, elevation p1-p99 264-2725 m
+[  373s] seed 0 done
+[  633s] seed 1 done
+[  895s] seed 2 done
+[ 1147s] seed 3 done
+[ 1401s] seed 4 done
+    district                    variant model  n_test  n_pos  heldout_auc  seed_sd  block_cv_inside
+0   Bilaspur  13 features, no elevation    RF     427    234        0.777    0.021            0.807
+1   Bilaspur                14 features    FR     427    234        0.798    0.021            0.801
+2   Bilaspur                14 features    RF     427    234        0.805    0.017            0.807
+3     Chamba  13 features, no elevation    RF     711    334        0.532    0.014            0.582
+4     Chamba                14 features    FR     711    334        0.643    0.011            0.720
+5     Chamba                14 features    RF     711    334        0.732    0.011            0.766
+6   Hamirpur  13 features, no elevation    RF     236     54        0.811    0.010            0.812
+7   Hamirpur                14 features    FR     236     54        0.763    0.018            0.781
+8   Hamirpur                14 features    RF     236     54        0.820    0.013            0.861
+9     Kangra  13 features, no elevation    RF     902    491        0.771    0.019            0.834
+10    Kangra                14 features    FR     902    491        0.735    0.016            0.807
+11    Kangra                14 features    RF     902    491        0.822    0.014            0.848
+12   Kinnaur  13 features, no elevation    RF     195    110        0.564    0.024            0.724
+13   Kinnaur                14 features    FR     195    110        0.841    0.007            0.808
+14   Kinnaur                14 features    RF     195    110        0.866    0.020            0.889
+15     Kullu  13 features, no elevation    RF     688    270        0.665    0.016            0.676
+16     Kullu                14 features    FR     688    270        0.735    0.014            0.697
+17     Kullu                14 features    RF     688    270        0.735    0.006            0.737
+18     Mandi  13 features, no elevation    RF    1581    883        0.667    0.012            0.660
+19     Mandi                14 features    FR    1581    883        0.676    0.011            0.698
+20     Mandi                14 features    RF    1581    883        0.729    0.012            0.737
+21    Shimla  13 features, no elevation    RF    1938   1000        0.633    0.004            0.628
+22    Shimla                14 features    FR    1938   1000        0.673    0.010            0.665
+23    Shimla                14 features    RF    1938   1000        0.670    0.009            0.694
+24   Sirmaur  13 features, no elevation    RF    1822   1094        0.698    0.007            0.761
+25   Sirmaur                14 features    FR    1822   1094        0.681    0.006            0.766
+26   Sirmaur                14 features    RF    1822   1094        0.763    0.015            0.809
+27     Solan  13 features, no elevation    RF     846    557        0.682    0.016            0.679
+28     Solan                14 features    FR     846    557        0.661    0.018            0.686
+29     Solan                14 features    RF     846    557        0.678    0.018            0.692
+30       Una  13 features, no elevation    RF     242     53        0.867    0.024            0.817
+31       Una                14 features    FR     242     53        0.825    0.026            0.851
+32       Una                14 features    RF     242     53        0.868    0.022            0.837
+
+pooled mean held-out AUC by model/variant:
+                                   mean    std
+variant                   model              
+13 features, no elevation RF     0.697  0.100
+14 features               FR     0.730  0.068
+                          RF     0.772  0.068

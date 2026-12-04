@@ -1,0 +1,32 @@
+{
+ "mean_hazard vs loss_lakh": {
+  "rho": 0.385,
+  "p_perm": 0.224,
+  "n": 12
+ },
+ "mean_hazard vs loss_lakh_per_km": {
+  "rho": 0.392,
+  "p_perm": 0.212,
+  "n": 12
+ },
+ "mean_hazard vs roads_closed": {
+  "rho": 0.462,
+  "p_perm": 0.13,
+  "n": 12
+ },
+ "share_km_hazard_gt_half vs loss_lakh_per_km": {
+  "rho": 0.357,
+  "p_perm": 0.252,
+  "n": 12
+ },
+ "osm_km_covered vs loss_lakh": {
+  "rho": 0.748,
+  "p_perm": 0.008,
+  "n": 12
+ },
+ "mean_hazard_outside_home vs loss_lakh_per_km": {
+  "rho": 0.282,
+  "p_perm": 0.409,
+  "n": 11
+ }
+}

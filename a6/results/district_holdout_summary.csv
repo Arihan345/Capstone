@@ -1,0 +1,34 @@
+district,variant,model,n_test,n_pos,heldout_auc,seed_sd,block_cv_inside
+Bilaspur,"13 features, no elevation",RF,427,234,0.777,0.021,0.807
+Bilaspur,14 features,FR,427,234,0.798,0.021,0.801
+Bilaspur,14 features,RF,427,234,0.805,0.017,0.807
+Chamba,"13 features, no elevation",RF,711,334,0.532,0.014,0.582
+Chamba,14 features,FR,711,334,0.643,0.011,0.72
+Chamba,14 features,RF,711,334,0.732,0.011,0.766
+Hamirpur,"13 features, no elevation",RF,236,54,0.811,0.01,0.812
+Hamirpur,14 features,FR,236,54,0.763,0.018,0.781
+Hamirpur,14 features,RF,236,54,0.82,0.013,0.861
+Kangra,"13 features, no elevation",RF,902,491,0.771,0.019,0.834
+Kangra,14 features,FR,902,491,0.735,0.016,0.807
+Kangra,14 features,RF,902,491,0.822,0.014,0.848
+Kinnaur,"13 features, no elevation",RF,195,110,0.564,0.024,0.724
+Kinnaur,14 features,FR,195,110,0.841,0.007,0.808
+Kinnaur,14 features,RF,195,110,0.866,0.02,0.889
+Kullu,"13 features, no elevation",RF,688,270,0.665,0.016,0.676
+Kullu,14 features,FR,688,270,0.735,0.014,0.697
+Kullu,14 features,RF,688,270,0.735,0.006,0.737
+Mandi,"13 features, no elevation",RF,1581,883,0.667,0.012,0.66
+Mandi,14 features,FR,1581,883,0.676,0.011,0.698
+Mandi,14 features,RF,1581,883,0.729,0.012,0.737
+Shimla,"13 features, no elevation",RF,1938,1000,0.633,0.004,0.628
+Shimla,14 features,FR,1938,1000,0.673,0.01,0.665
+Shimla,14 features,RF,1938,1000,0.67,0.009,0.694
+Sirmaur,"13 features, no elevation",RF,1822,1094,0.698,0.007,0.761
+Sirmaur,14 features,FR,1822,1094,0.681,0.006,0.766
+Sirmaur,14 features,RF,1822,1094,0.763,0.015,0.809
+Solan,"13 features, no elevation",RF,846,557,0.682,0.016,0.679
+Solan,14 features,FR,846,557,0.661,0.018,0.686
+Solan,14 features,RF,846,557,0.678,0.018,0.692
+Una,"13 features, no elevation",RF,242,53,0.867,0.024,0.817
+Una,14 features,FR,242,53,0.825,0.026,0.851
+Una,14 features,RF,242,53,0.868,0.022,0.837

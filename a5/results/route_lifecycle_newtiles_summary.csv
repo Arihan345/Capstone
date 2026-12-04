@@ -1,0 +1,16 @@
+tile,method,f1,build_ratio,life_ratio,hz_ratio,repair_closure_share,wins_vs_real
+N31_E078,Calibrated on 10 study-area roads,0.36,0.52,0.54,0.71,0.02,0.83
+N31_E078,Hand-set weights,0.56,0.2,0.23,1.03,0.07,1.0
+N31_E078,"Learned, in-region (ceiling)",0.54,0.23,0.26,1.07,0.07,0.98
+N31_E078,"Learned, transferred from home tile",0.56,0.31,0.34,1.03,0.05,0.98
+N31_E078,Shortest (distance only),0.19,1.45,1.42,0.55,0.01,0.28
+N32_E077,Calibrated on 10 study-area roads,0.26,0.63,0.64,0.71,0.05,0.83
+N32_E077,Hand-set weights,0.27,0.35,0.4,0.92,0.08,0.96
+N32_E077,"Learned, in-region (ceiling)",0.32,0.38,0.42,1.03,0.08,0.93
+N32_E077,"Learned, transferred from home tile",0.38,0.44,0.47,1.06,0.08,0.9
+N32_E077,Shortest (distance only),0.22,2.02,1.93,0.64,0.01,0.22
+N32_E078,Calibrated on 10 study-area roads,0.21,1.03,0.97,0.6,0.04,0.5
+N32_E078,Hand-set weights,0.43,0.48,0.54,0.83,0.08,0.97
+N32_E078,"Learned, in-region (ceiling)",0.46,0.49,0.56,1.05,0.11,0.91
+N32_E078,"Learned, transferred from home tile",0.46,0.56,0.63,1.03,0.09,0.84
+N32_E078,Shortest (distance only),0.19,2.14,1.95,0.58,0.01,0.24

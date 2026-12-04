@@ -1,0 +1,16 @@
+{
+ "_help": "Copy to data/raw/pwd_rates.json, replace every value with a figure from the HP PWD schedule of rates (or your own cited source), then run: python a2/a2_eval.py --rates data/raw/pwd_rates.json. Use ONE currency unit everywhere (e.g. lakh rupees). The values below are the relative-unit PLACEHOLDERS the code uses today; none is a real rate.",
+ "cBase":   10.0,  "_cBase":   "construction cost per km of new road on easy ground (formation, pavement, drainage)",
+ "cEarth":  40.0,  "_cEarth":  "extra cost per unit of earthwork index (one unit = 1 km of cut/fill whose slope exceeds the road grade; this is a geometric proxy, so calibrate it against a cut volume rate)",
+ "cStruct":  5.0,  "_cStruct":  "cost per stream crossing (culvert or small bridge)",
+ "cGrade": 150.0,  "_cGrade":  "extra cost per km of road steeper than 6 percent (extra length and structures to hold the grade)",
+ "cHard": 1500.0,  "_cHard":   "penalty per km steeper than 25 percent; effectively forbids it",
+ "mAnn":     0.2,  "_mAnn":     "routine maintenance per km per year",
+ "rho":      0.1,  "_rho":      "landslide events per year per km of road at hazard probability 1. This is the weakest assumption: it should be calibrated on damage records (see a2_validate.py --damage)",
+ "rEv":      3.0,  "_rEv":      "repair cost per landslide event",
+ "cClose":   1.0,  "_cClose":   "closure cost per event (detour, lost access), scaled up near buildings and facilities by the exposure weight",
+ "cUser":   0.05,  "_cUser":    "road user cost per km of road per year at the assumed traffic",
+ "traffic":  1.0,  "_traffic":  "relative traffic level (1 = the level cUser refers to); replace with a traffic count if available",
+ "disc":    0.08,  "_disc":     "discount rate",
+ "years":     30,  "_years":    "analysis period in years"
+}

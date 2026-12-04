@@ -1,0 +1,71 @@
+{
+ "keys": [
+  "2021_post",
+  "2022_post",
+  "2023_post",
+  "2024_post",
+  "2025_post"
+ ],
+ "pairs": [
+  {
+   "pair": "2021_post->2022_post",
+   "offsets": [
+    0.0,
+    0.0
+   ],
+   "valid_share_before": 0.795,
+   "valid_share_after": 0.769,
+   "patches_20m": 40,
+   "scar_cells": 77,
+   "scar_ha": 6.9,
+   "observed_cells": 1177237
+  },
+  {
+   "pair": "2022_post->2023_post",
+   "offsets": [
+    0.0,
+    0.0
+   ],
+   "valid_share_before": 0.769,
+   "valid_share_after": 0.684,
+   "patches_20m": 6,
+   "scar_cells": 4,
+   "scar_ha": 0.4,
+   "observed_cells": 1073553
+  },
+  {
+   "pair": "2023_post->2024_post",
+   "offsets": [
+    0.0,
+    0.0
+   ],
+   "valid_share_before": 0.684,
+   "valid_share_after": 0.86,
+   "patches_20m": 10,
+   "scar_cells": 74,
+   "scar_ha": 6.7,
+   "observed_cells": 1030443
+  },
+  {
+   "pair": "2024_post->2025_post",
+   "offsets": [
+    0.0,
+    0.0
+   ],
+   "valid_share_before": 0.86,
+   "valid_share_after": 0.818,
+   "patches_20m": 17,
+   "scar_cells": 67,
+   "scar_ha": 6.0,
+   "observed_cells": 1175712
+  }
+ ],
+ "scar_cells": 222,
+ "scar_ha": 20.0,
+ "patches": 23,
+ "observed_cells": 1284345,
+ "roads": {
+  "scar_within_30m_of_road": 0.0,
+  "observed_within_30m_of_road": 0.047
+ }
+}

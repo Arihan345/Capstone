@@ -1,0 +1,30 @@
+[   13s] layers (3739, 3183) land cover: True
+[   13s] road network nodes 197262 ways 3761
+[   19s] quadrant 0: 40 test trips, 105431 training road points
+[   32s] quadrant 0 done
+[   38s] quadrant 1: 40 test trips, 167968 training road points
+[   50s] quadrant 1 done
+[   57s] quadrant 2: 40 test trips, 158516 training road points
+[   70s] quadrant 2 done
+[   76s] quadrant 3: 40 test trips, 208663 training road points
+[   90s] quadrant 3 done
+                                    f150                f300             
+                                    mean    std count   mean    std count
+method                                                                   
+Calibrated on 10 study-area roads  0.362  0.219   156  0.580  0.278   156
+Hand-set weights                   0.407  0.264   156  0.635  0.272   156
+RSF + land cover                   0.461  0.272   156  0.655  0.276   156
+RSF terrain                        0.362  0.279   156  0.561  0.308   156
+Shortest (distance only)           0.182  0.141   156  0.317  0.217   156
+                              method  mean_gain_vs_shortest  ci_lo  ci_hi    n  win_rate
+0  Calibrated on 10 study-area roads                  0.180  0.139  0.222  156     0.750
+1                   Hand-set weights                  0.225  0.179  0.271  156     0.782
+2                   RSF + land cover                  0.279  0.231  0.326  156     0.788
+3                        RSF terrain                  0.180  0.134  0.228  156     0.667
+method  Calibrated on 10 study-area roads  Hand-set weights  RSF + land cover  RSF terrain  Shortest (distance only)
+quad                                                                                                                
+0                                   0.354             0.315             0.295        0.157                     0.142
+1                                   0.268             0.299             0.447        0.300                     0.228
+2                                   0.340             0.435             0.407        0.405                     0.188
+3                                   0.483             0.572             0.684        0.575                     0.169
+[   90s] done

@@ -1,0 +1,24 @@
+terrain stack (14, 3739, 3183)
+dem factors 15
+{'ALL (dem15+landcover+soil+geology+water)': 36, 'ALL15 DEM': 15, 'scale': 8, 'hydro': 3, 'solar': 2, 'other': 2, 'landcover': 8, 'soil': 6, 'geology': 6, 'water': 1}
+positives in the tile 718
+curve {'positives': 100, 'auc_mean': np.float64(0.8131247345047503), 'auc_sd': np.float64(0.04299907688862135)}
+curve {'positives': 200, 'auc_mean': np.float64(0.8265605576147305), 'auc_sd': np.float64(0.020839559845364675)}
+curve {'positives': 400, 'auc_mean': np.float64(0.8225308957582633), 'auc_sd': np.float64(0.0228718207649065)}
+curve {'positives': 718, 'auc_mean': np.float64(0.8268193981097303), 'auc_sd': np.float64(0.0027709603893791524)}
+seed 0 n 1436 baseline 0.827 {'ALL (dem15+landcover+soil+geology+water)': 0.037, 'ALL15 DEM': 0.015, 'scale': 0.012, 'hydro': 0.003, 'solar': -0.0, 'other': 0.005, 'landcover': 0.005, 'soil': 0.016, 'geology': 0.012, 'water': 0.024}
+seed 1 n 1436 baseline 0.822 {'ALL (dem15+landcover+soil+geology+water)': 0.035, 'ALL15 DEM': 0.01, 'scale': 0.009, 'hydro': 0.002, 'solar': -0.004, 'other': 0.001, 'landcover': -0.002, 'soil': 0.016, 'geology': 0.007, 'water': 0.017}
+seed 2 n 1436 baseline 0.83 {'ALL (dem15+landcover+soil+geology+water)': 0.031, 'ALL15 DEM': 0.002, 'scale': 0.001, 'hydro': 0.002, 'solar': 0.0, 'other': -0.002, 'landcover': 0.006, 'soil': 0.013, 'geology': 0.009, 'water': 0.029}
+seed 3 n 1436 baseline 0.828 {'ALL (dem15+landcover+soil+geology+water)': 0.037, 'ALL15 DEM': 0.01, 'scale': 0.012, 'hydro': 0.002, 'solar': -0.001, 'other': 0.005, 'landcover': 0.008, 'soil': 0.014, 'geology': 0.01, 'water': 0.027}
+seed 4 n 1436 baseline 0.828 {'ALL (dem15+landcover+soil+geology+water)': 0.031, 'ALL15 DEM': 0.009, 'scale': 0.013, 'hydro': 0.003, 'solar': -0.002, 'other': 0.009, 'landcover': 0.009, 'soil': 0.017, 'geology': 0.015, 'water': 0.022}
+                                      block  layers  baseline_auc  seed_sd  mean_gain  gain_sd  seeds_positive  admitted
+0  ALL (dem15+landcover+soil+geology+water)      36        0.8268   0.0028     0.0342   0.0026               5      True
+1                                 ALL15 DEM      15        0.8268   0.0028     0.0091   0.0047               5      True
+2                                     scale       8        0.8268   0.0028     0.0094   0.0051               5      True
+3                                     hydro       3        0.8268   0.0028     0.0025   0.0005               5     False
+4                                     solar       2        0.8268   0.0028    -0.0014   0.0017               1     False
+5                                     other       2        0.8268   0.0028     0.0035   0.0041               4     False
+6                                 landcover       8        0.8268   0.0028     0.0053   0.0042               4     False
+7                                      soil       6        0.8268   0.0028     0.0153   0.0016               5      True
+8                                   geology       6        0.8268   0.0028     0.0106   0.0027               5      True
+9                                     water       1        0.8268   0.0028     0.0237   0.0049               5      True

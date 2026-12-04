@@ -1,0 +1,5 @@
+method,f150,f300,prec150,rec150,len_ratio,steep_pred,bends_pred
+Hand-set weights,0.403,0.638,0.424,0.388,0.873,0.292,0.689
+Learned RSF (A1),0.487,0.671,0.509,0.47,0.873,0.345,0.671
+Max-ent IRL,0.354,0.532,0.375,0.337,0.799,0.575,0.281
+Shortest (distance only),0.173,0.287,0.192,0.162,0.705,0.584,0.0

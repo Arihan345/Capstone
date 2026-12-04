@@ -1,0 +1,74 @@
+{
+ "levels": {
+  "Planner": [
+   4,
+   4,
+   3,
+   3
+  ],
+  "PWD engineer": [
+   5,
+   4,
+   2,
+   2
+  ],
+  "Disaster management": [
+   2,
+   5,
+   2,
+   3
+  ],
+  "Environment department": [
+   2,
+   3,
+   5,
+   2
+  ],
+  "Local community": [
+   2,
+   3,
+   2,
+   5
+  ]
+ },
+ "weights": {
+  "Planner": [
+   0.25,
+   0.25,
+   0.25,
+   0.25
+  ],
+  "PWD engineer": [
+   0.3333,
+   0.3333,
+   0.1667,
+   0.1667
+  ],
+  "Disaster management": [
+   0.1634,
+   0.3952,
+   0.1634,
+   0.2781
+  ],
+  "Environment department": [
+   0.1634,
+   0.2781,
+   0.3952,
+   0.1634
+  ],
+  "Local community": [
+   0.1634,
+   0.2781,
+   0.1634,
+   0.3952
+  ]
+ },
+ "consistency_ratio": {
+  "Planner": 0.0,
+  "PWD engineer": 0.0,
+  "Disaster management": 0.0225,
+  "Environment department": 0.0225,
+  "Local community": 0.0225
+ },
+ "note": "levels are placeholder judgments by the author"
+}

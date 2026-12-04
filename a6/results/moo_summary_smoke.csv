@@ -1,0 +1,2 @@
+pair,real_km,front_size,presets_scored,presets_dominated,real_road_dominated,dominated_Shortest,dominated_Hand-set,dominated_Learned (A1),dominated_Risk-averse,dominated_Environment-first,dominated_Access-first,f1_range,f2_range,f3_range,f4_range
+0,13.820552212167117,12,6,2,True,True,False,False,False,True,False,0.4717094513776306,0.6909533221457396,1.8960172723452466,5897.064453125

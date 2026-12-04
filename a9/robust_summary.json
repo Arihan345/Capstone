@@ -1,0 +1,80 @@
+[
+ {
+  "hw": 0,
+  "n": 12,
+  "length_km": 22.414080799620848,
+  "hz_typical": 11.002851519907201,
+  "hz_extreme": 20.813086181644817,
+  "cost_typical": 1301.9193201681699,
+  "cost_extreme": 1346.0959187150027,
+  "minimax_regret_pct": 10.177250903867275,
+  "cvar_worst2_cost": 1344.911359989425,
+  "hz_extreme_change_pct": 0.0,
+  "cost_typical_change_pct": 0.0
+ },
+ {
+  "hw": 1,
+  "n": 12,
+  "length_km": 22.17964061686949,
+  "hz_typical": 10.868024886760105,
+  "hz_extreme": 20.57740670901587,
+  "cost_typical": 1297.973733624169,
+  "cost_extreme": 1341.6961804044315,
+  "minimax_regret_pct": 9.817750411456617,
+  "cvar_worst2_cost": 1340.5144550857942,
+  "hz_extreme_change_pct": -1.1323619696380849,
+  "cost_typical_change_pct": -0.3030592205583993
+ },
+ {
+  "hw": 3,
+  "n": 12,
+  "length_km": 21.915080124145984,
+  "hz_typical": 10.626315363518863,
+  "hz_extreme": 20.308417960162974,
+  "cost_typical": 1273.4572987715085,
+  "cost_extreme": 1317.0569041070892,
+  "minimax_regret_pct": 7.95152851860953,
+  "cvar_worst2_cost": 1315.8681091709743,
+  "hz_extreme_change_pct": -2.42476400221181,
+  "cost_typical_change_pct": -2.186158616417566
+ },
+ {
+  "hw": 10,
+  "n": 12,
+  "length_km": 20.68439304762609,
+  "hz_typical": 10.111662333073605,
+  "hz_extreme": 19.184819145462264,
+  "cost_typical": 1240.146280918202,
+  "cost_extreme": 1281.003734371039,
+  "minimax_regret_pct": 4.8262892125429255,
+  "cvar_worst2_cost": 1279.8935575728685,
+  "hz_extreme_change_pct": -7.82328493704375,
+  "cost_typical_change_pct": -4.744767075273815
+ },
+ {
+  "hw": 30,
+  "n": 12,
+  "length_km": 19.284712712534347,
+  "hz_typical": 9.377183639240853,
+  "hz_extreme": 17.860891858469973,
+  "cost_typical": 1212.7279413734984,
+  "cost_extreme": 1250.931041004855,
+  "minimax_regret_pct": 3.015002061181267,
+  "cvar_worst2_cost": 1249.8809205734347,
+  "hz_extreme_change_pct": -14.184317969040084,
+  "cost_typical_change_pct": -6.850760827725521
+ },
+ {
+  "hw": 100,
+  "n": 12,
+  "length_km": 17.8667916794085,
+  "hz_typical": 8.628258044092961,
+  "hz_extreme": 16.519008734554827,
+  "cost_typical": 1210.6234089521538,
+  "cost_extreme": 1246.1563536272952,
+  "minimax_regret_pct": 1.167101094780789,
+  "cvar_worst2_cost": 1245.167643459464,
+  "hz_extreme_change_pct": -20.63162286272068,
+  "cost_typical_change_pct": -7.012409279264964
+ }
+]

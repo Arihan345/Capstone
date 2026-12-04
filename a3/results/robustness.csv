@@ -1,0 +1,6 @@
+variant,n_events,n_strata,n_test,auc_rain_seasonal,auc_seasonal,gain,seeds_ci_above_0,beta_sum
+baseline (accuracy <= 10 km),340,340,181,0.773,0.6,0.173,5/5,1.874
+accuracy <= 5 km,255,255,147,0.772,0.584,0.188,5/5,1.855
+accuracy <= 1 km,85,85,67,,,,0/0,1.664
+drop largest cell 33.25_75.25,314,314,164,0.782,0.614,0.168,5/5,2.02
+drop top 3 cells,285,285,154,0.768,0.614,0.154,5/5,1.927

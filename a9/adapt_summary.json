@@ -1,0 +1,83 @@
+{
+ "n_routes": 108,
+ "real": {
+  "base_cost": 347.63142349447116,
+  "hz_ext_km": 10.9475,
+  "harden_pct_u20": 83.03264310906602,
+  "harden_pct_u10": 81.39730150814721,
+  "harden_pct_u30": 84.66798470998482
+ },
+ "searched": {
+  "base_cost": 234.08058251902662,
+  "hz_ext_km": 9.0121875,
+  "harden_pct_u20": 99.08179683910264,
+  "harden_pct_u10": 97.12686528612312,
+  "harden_pct_u30": 101.03672839208217
+ },
+ "by_name": {
+  "Access-first": {
+   "hz_ext_km": 9.03,
+   "harden_pct_u20": 99.71,
+   "harden_cost_u20": 233.83,
+   "base_cost": 233.19
+  },
+  "Bypass settlements": {
+   "hz_ext_km": 9.42,
+   "harden_pct_u20": 99.13,
+   "harden_cost_u20": 244.0,
+   "base_cost": 244.21
+  },
+  "Environment-first": {
+   "hz_ext_km": 9.49,
+   "harden_pct_u20": 99.54,
+   "harden_cost_u20": 245.77,
+   "base_cost": 245.44
+  },
+  "Flood-averse": {
+   "hz_ext_km": 8.9,
+   "harden_pct_u20": 99.61,
+   "harden_cost_u20": 230.24,
+   "base_cost": 229.86
+  },
+  "Hand-set": {
+   "hz_ext_km": 9.22,
+   "harden_pct_u20": 98.57,
+   "harden_cost_u20": 238.86,
+   "base_cost": 240.99
+  },
+  "Learned (A1)": {
+   "hz_ext_km": 9.48,
+   "harden_pct_u20": 99.81,
+   "harden_cost_u20": 245.22,
+   "base_cost": 244.24
+  },
+  "Real road": {
+   "hz_ext_km": 10.95,
+   "harden_pct_u20": 83.03,
+   "harden_cost_u20": 283.52,
+   "base_cost": 347.63
+  },
+  "Risk-averse": {
+   "hz_ext_km": 8.74,
+   "harden_pct_u20": 98.12,
+   "harden_cost_u20": 226.47,
+   "base_cost": 229.35
+  },
+  "Shortest": {
+   "hz_ext_km": 7.81,
+   "harden_pct_u20": 98.17,
+   "harden_cost_u20": 201.98,
+   "base_cost": 205.38
+  }
+ },
+ "paired_ratio_to_real_u20": {
+  "Access-first": 0.8423503928082039,
+  "Bypass settlements": 0.8833890013090215,
+  "Environment-first": 0.8894223644668897,
+  "Flood-averse": 0.8315422272010996,
+  "Hand-set": 0.8621759102736078,
+  "Learned (A1)": 0.8870148086530847,
+  "Risk-averse": 0.8169368269459022,
+  "Shortest": 0.72106186921605
+ }
+}

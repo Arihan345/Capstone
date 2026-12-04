@@ -1,0 +1,121 @@
+pair,holder,forced_pick_of,regret
+0,Planner,PWD engineer,0.05915506164941409
+0,Planner,Disaster management,0.01482695345283852
+0,Planner,Environment department,0.0
+0,Planner,Local community,0.01482695345283852
+0,PWD engineer,Planner,0.04877291442905768
+0,PWD engineer,Disaster management,0.0027365675576938586
+0,PWD engineer,Environment department,0.04877291442905768
+0,PWD engineer,Local community,0.0027365675576938586
+0,Disaster management,Planner,0.08375459529331836
+0,Disaster management,PWD engineer,0.03780038079219361
+0,Disaster management,Environment department,0.08375459529331836
+0,Disaster management,Local community,0.0
+0,Environment department,Planner,0.0
+0,Environment department,PWD engineer,0.11916745426214309
+0,Environment department,Disaster management,0.049243308409759046
+0,Environment department,Local community,0.049243308409759046
+0,Local community,Planner,0.0330497364901946
+0,Local community,PWD engineer,0.06333149002562372
+0,Local community,Disaster management,0.0
+0,Local community,Environment department,0.0330497364901946
+1,Planner,PWD engineer,0.006495511408428967
+1,Planner,Disaster management,0.020706253229547333
+1,Planner,Environment department,0.020706253229547333
+1,Planner,Local community,0.020706253229547333
+1,PWD engineer,Planner,0.11425661425091665
+1,PWD engineer,Disaster management,0.15613974491777682
+1,PWD engineer,Environment department,0.15613974491777682
+1,PWD engineer,Local community,0.15613974491777682
+1,Disaster management,Planner,0.12904143004215773
+1,Disaster management,PWD engineer,0.02647687616637967
+1,Disaster management,Environment department,0.0
+1,Disaster management,Local community,0.0
+1,Environment department,Planner,0.026252412165089167
+1,Environment department,PWD engineer,0.0607670014469322
+1,Environment department,Disaster management,0.0
+1,Environment department,Local community,0.0
+1,Local community,Planner,0.08771155511896372
+1,Local community,PWD engineer,0.0924279487088337
+1,Local community,Disaster management,0.0
+1,Local community,Environment department,0.0
+2,Planner,PWD engineer,0.011743921686440284
+2,Planner,Disaster management,0.011743921686440284
+2,Planner,Environment department,0.0
+2,Planner,Local community,0.011743921686440284
+2,PWD engineer,Planner,0.04273829795800799
+2,PWD engineer,Disaster management,0.0
+2,PWD engineer,Environment department,0.04273829795800799
+2,PWD engineer,Local community,0.0
+2,Disaster management,Planner,0.0760719201441235
+2,Disaster management,PWD engineer,0.0
+2,Disaster management,Environment department,0.0760719201441235
+2,Disaster management,Local community,0.0
+2,Environment department,Planner,0.0
+2,Environment department,PWD engineer,0.0420794220895821
+2,Environment department,Disaster management,0.0420794220895821
+2,Environment department,Local community,0.0420794220895821
+2,Local community,Planner,0.030484612342067285
+2,Local community,PWD engineer,0.0
+2,Local community,Disaster management,0.0
+2,Local community,Environment department,0.030484612342067285
+3,Planner,PWD engineer,0.025679808283679995
+3,Planner,Disaster management,0.021042644013371747
+3,Planner,Environment department,0.0
+3,Planner,Local community,0.009455605997933603
+3,PWD engineer,Planner,0.09035966174897109
+3,PWD engineer,Disaster management,0.004210443290914967
+3,PWD engineer,Environment department,0.09035966174897109
+3,PWD engineer,Local community,0.1468716568478564
+3,Disaster management,Planner,0.020311393899554053
+3,Disaster management,PWD engineer,0.021661361690759107
+3,Disaster management,Environment department,0.020311393899554053
+3,Disaster management,Local community,0.04871623653913315
+3,Environment department,Planner,0.0
+3,Environment department,PWD engineer,0.0862991872258485
+3,Environment department,Disaster management,0.0861179759463494
+3,Environment department,Local community,0.014378866165948412
+3,Local community,Planner,0.018183720867828046
+3,Local community,PWD engineer,0.08568031268876769
+3,Local community,Disaster management,0.057339598765108246
+3,Local community,Environment department,0.018183720867828046
+4,Planner,PWD engineer,0.0
+4,Planner,Disaster management,0.0
+4,Planner,Environment department,0.0
+4,Planner,Local community,0.0
+4,PWD engineer,Planner,0.0
+4,PWD engineer,Disaster management,0.0
+4,PWD engineer,Environment department,0.0
+4,PWD engineer,Local community,0.0
+4,Disaster management,Planner,0.0
+4,Disaster management,PWD engineer,0.0
+4,Disaster management,Environment department,0.0
+4,Disaster management,Local community,0.0
+4,Environment department,Planner,0.0
+4,Environment department,PWD engineer,0.0
+4,Environment department,Disaster management,0.0
+4,Environment department,Local community,0.0
+4,Local community,Planner,0.0
+4,Local community,PWD engineer,0.0
+4,Local community,Disaster management,0.0
+4,Local community,Environment department,0.0
+5,Planner,PWD engineer,0.055584058413633675
+5,Planner,Disaster management,0.0006245849104797863
+5,Planner,Environment department,0.0
+5,Planner,Local community,0.0006245849104797863
+5,PWD engineer,Planner,0.15355418929117048
+5,PWD engineer,Disaster management,0.14875989429099268
+5,PWD engineer,Environment department,0.15355418929117048
+5,PWD engineer,Local community,0.14875989429099268
+5,Disaster management,Planner,0.006457583820494661
+5,Disaster management,PWD engineer,0.016442645477964923
+5,Disaster management,Environment department,0.006457583820494661
+5,Disaster management,Local community,0.0
+5,Environment department,Planner,0.0
+5,Environment department,PWD engineer,0.11957647493587598
+5,Environment department,Disaster management,0.0005602397746507504
+5,Environment department,Local community,0.0005602397746507504
+5,Local community,Planner,0.00039257157084959804
+5,Local community,PWD engineer,0.15741438472861852
+5,Local community,Disaster management,0.0
+5,Local community,Environment department,0.00039257157084959804

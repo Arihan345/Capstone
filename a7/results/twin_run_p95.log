@@ -1,0 +1,15 @@
+[   14s] twin ready; scenario p95 | protected cells 2194157 | people in tile 1335714
+[   14s] 6 origin-destination pairs; 35 have an existing road at least 1.3 times longer than the straight line
+[  219s] pair 0: real road 13.8 km; front 32; presets dominated 1/8; real road dominated False; distinct stakeholder picks 2
+[  424s] pair 1: real road 14.8 km; front 32; presets dominated 1/8; real road dominated False; distinct stakeholder picks 4
+[  625s] pair 2: real road 14.1 km; front 32; presets dominated 2/8; real road dominated False; distinct stakeholder picks 4
+[  831s] pair 3: real road 15.0 km; front 32; presets dominated 1/8; real road dominated False; distinct stakeholder picks 2
+[ 1033s] pair 4: real road 12.0 km; front 32; presets dominated 0/8; real road dominated False; distinct stakeholder picks 2
+[ 1237s] pair 5: real road 13.7 km; front 32; presets dominated 0/8; real road dominated False; distinct stakeholder picks 4
+   pair  front  presets_dominated  presets  real_dominated  distinct_picks
+0     0     32                  1        8           False               2
+1     1     32                  1        8           False               4
+2     2     32                  2        8           False               4
+3     3     32                  1        8           False               2
+4     4     32                  0        8           False               2
+5     5     32                  0        8           False               4

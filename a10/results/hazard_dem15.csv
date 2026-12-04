@@ -1,0 +1,6 @@
+block,layers,baseline_auc,seed_sd,mean_gain,gain_sd,seeds_positive,admitted
+ALL15 (all four families),15,0.8539,0.0315,0.0088,0.0086,3,False
+scale,8,0.8539,0.0315,-0.0015,0.0075,2,False
+hydro,3,0.8539,0.0315,0.0008,0.0042,3,False
+solar,2,0.8539,0.0315,0.0023,0.0076,3,False
+other,2,0.8539,0.0315,0.0059,0.0028,5,False

@@ -1,0 +1,11 @@
+block,layers,baseline_auc,seed_sd,mean_gain,gain_sd,seeds_positive,admitted
+ALL (dem15+landcover+soil+geology+water),36,0.8051,0.0108,0.0287,0.0076,5,True
+ALL15 DEM,15,0.8051,0.0108,0.0037,0.0038,4,False
+scale,8,0.8051,0.0108,0.0036,0.0056,4,False
+hydro,3,0.8051,0.0108,0.0035,0.0045,4,False
+solar,2,0.8051,0.0108,-0.0031,0.003,1,False
+other,2,0.8051,0.0108,0.0009,0.0022,3,False
+landcover,8,0.8051,0.0108,0.0034,0.0024,4,False
+soil,6,0.8051,0.0108,0.0067,0.013,3,False
+geology,6,0.8051,0.0108,0.0131,0.0042,5,True
+water,1,0.8051,0.0108,0.0208,0.0065,5,True

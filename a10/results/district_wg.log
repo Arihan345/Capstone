@@ -1,0 +1,41 @@
+districts: ['Bilaspur', 'Chamba', 'Hamirpur', 'Kangra', 'Kinnaur', 'Kullu', 'Lahaul and Spiti', 'Mandi', 'Shimla', 'Sirmaur', 'Solan', 'Una']
+[   24s] N32E076: grid (3739, 3183), 701 recorded landslides, 2.7% edge fill masked, elevation p1-p99 440-5494 m
+[   47s] N31_E076: grid (3738, 3216), 1291 recorded landslides, 2.7% edge fill masked, elevation p1-p99 250-2013 m
+[   73s] N31_E077: grid (3767, 3251), 1647 recorded landslides, 4.4% edge fill masked, elevation p1-p99 910-5402 m
+[   96s] N30_E077: grid (3766, 3281), 1453 recorded landslides, 4.2% edge fill masked, elevation p1-p99 264-2725 m
+water pixels 643545
+GLiM classes ['mt', 'pa', 'sc', 'sm', 'ss', 'su']
+seed 0: 10184 points kept of 10184
+[  310s] seed 0 done
+seed 1: 10184 points kept of 10184
+[  517s] seed 1 done
+seed 2: 10184 points kept of 10184
+[  728s] seed 2 done
+seed 3: 10184 points kept of 10184
+[  941s] seed 3 done
+seed 4: 10184 points kept of 10184
+[ 1150s] seed 4 done
+variant   + geology  + water  + water + geology  14 terrain  n_pos  gain + water  gain + geology  gain + water + geology
+district                                                                                                                
+Bilaspur      0.811    0.807              0.813       0.805    234         0.002           0.006                   0.008
+Chamba        0.742    0.757              0.761       0.732    334         0.024           0.009                   0.028
+Hamirpur      0.817    0.823              0.824       0.820     54         0.003          -0.003                   0.003
+Kangra        0.821    0.826              0.826       0.822    491         0.004          -0.001                   0.004
+Kinnaur       0.868    0.887              0.886       0.866    110         0.021           0.001                   0.020
+Kullu         0.739    0.734              0.737       0.735    270        -0.001           0.004                   0.002
+Mandi         0.732    0.735              0.738       0.729    883         0.006           0.003                   0.009
+Shimla        0.668    0.673              0.667       0.670   1000         0.003          -0.002                  -0.002
+Sirmaur       0.761    0.754              0.757       0.763   1094        -0.008          -0.001                  -0.005
+Solan         0.676    0.685              0.685       0.678    557         0.007          -0.002                   0.007
+Una           0.857    0.870              0.865       0.868     53         0.002          -0.011                  -0.003
+
+mean held-out AUC over districts:
+                     mean    std
+variant                        
++ geology          0.772  0.006
++ water            0.777  0.005
++ water + geology  0.778  0.005
+14 terrain         0.772  0.006
++ water: mean gain +0.006, improved in 9 of 11 districts, worst -0.008, best +0.024
++ geology: mean gain +0.000, improved in 5 of 11 districts, worst -0.011, best +0.009
++ water + geology: mean gain +0.006, improved in 8 of 11 districts, worst -0.005, best +0.028

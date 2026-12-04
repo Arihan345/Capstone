@@ -1,0 +1,48 @@
+[    2s] seed 0 fold 0: 21 demos, 20 test trips
+[   19s]   irl iter 1: nll/step 8.6662  |grad| 3.1041
+[   78s]   irl iter 5: nll/step 7.5243  |grad| 0.7990
+[  151s]   irl iter 10: nll/step 7.1470  |grad| 0.4787
+[  224s]   irl iter 15: nll/step 6.9581  |grad| 0.3271
+[  297s]   irl iter 20: nll/step 6.8766  |grad| 0.3167
+[  371s]   irl iter 25: nll/step 6.8284  |grad| 0.1973
+[  443s]   irl iter 30: nll/step 6.8029  |grad| 0.1180
+[  448s] fold 0 done
+[  449s] seed 0 fold 1: 23 demos, 20 test trips
+[  465s]   irl iter 1: nll/step 6.2476  |grad| 2.6152
+[  523s]   irl iter 5: nll/step 5.4000  |grad| 0.8206
+[  596s]   irl iter 10: nll/step 5.1044  |grad| 0.5218
+[  669s]   irl iter 15: nll/step 4.9532  |grad| 0.3425
+[  743s]   irl iter 20: nll/step 4.8365  |grad| 0.3006
+[  817s]   irl iter 25: nll/step 4.7825  |grad| 0.1998
+[  890s]   irl iter 30: nll/step 4.7528  |grad| 0.2411
+[  896s] fold 1 done
+[  896s] seed 0 fold 2: 22 demos, 20 test trips
+[  912s]   irl iter 1: nll/step 6.7687  |grad| 2.4898
+[  971s]   irl iter 5: nll/step 5.8364  |grad| 0.6850
+[ 1043s]   irl iter 10: nll/step 5.5459  |grad| 0.6405
+[ 1117s]   irl iter 15: nll/step 5.3686  |grad| 0.3761
+[ 1190s]   irl iter 20: nll/step 5.2526  |grad| 0.2719
+[ 1264s]   irl iter 25: nll/step 5.2088  |grad| 0.1733
+[ 1336s]   irl iter 30: nll/step 5.1710  |grad| 0.1125
+[ 1341s] fold 2 done
+[ 1342s] seed 0 fold 3: 21 demos, 20 test trips
+[ 1355s]   irl iter 1: nll/step 7.6973  |grad| 1.6995
+[ 1403s]   irl iter 5: nll/step 6.8252  |grad| 0.9849
+[ 1463s]   irl iter 10: nll/step 6.4773  |grad| 0.5472
+[ 1522s]   irl iter 15: nll/step 6.2983  |grad| 0.3414
+[ 1581s]   irl iter 20: nll/step 6.2144  |grad| 0.2614
+[ 1641s]   irl iter 25: nll/step 6.1570  |grad| 0.1650
+[ 1701s]   irl iter 30: nll/step 6.1203  |grad| 0.1640
+[ 1707s] fold 3 done
+                           f150   f300  prec150  rec150  len_ratio  steep_pred  bends_pred
+method                                                                                    
+Hand-set weights          0.403  0.638    0.424   0.388      0.873       0.292       0.689
+Learned RSF (A1)          0.487  0.671    0.509   0.470      0.873       0.345       0.671
+Max-ent IRL               0.354  0.532    0.375   0.337      0.799       0.575       0.281
+Shortest (distance only)  0.173  0.287    0.192   0.162      0.705       0.584       0.000
+                  a                         b  mean_diff  ci_lo  ci_hi  n_pairs  win_rate  folds_a_wins
+0       Max-ent IRL          Learned RSF (A1)     -0.133 -0.208 -0.057       77     0.312             0
+1       Max-ent IRL          Hand-set weights     -0.050 -0.129  0.032       77     0.403             0
+2       Max-ent IRL  Shortest (distance only)      0.181  0.131  0.241       77     0.701             4
+3  Learned RSF (A1)          Hand-set weights      0.084  0.042  0.126       77     0.623             3
+[ 1707s] done

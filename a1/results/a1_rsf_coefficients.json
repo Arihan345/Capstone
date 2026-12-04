@@ -1,0 +1,106 @@
+{
+ "0": {
+  "RSF terrain": {
+   "slope": -0.097,
+   "landslide risk": 0.242,
+   "near stream": 0.181,
+   "relief": -0.009,
+   "ridge": -0.068,
+   "valley": 0.041
+  },
+  "RSF + land cover": {
+   "slope": -0.185,
+   "landslide risk": 0.316,
+   "near stream": 0.134,
+   "relief": 0.035,
+   "ridge": -0.077,
+   "valley": 0.059,
+   "landcover 10": 0.352,
+   "landcover 20": 0.0,
+   "landcover 30": 0.442,
+   "landcover 40": 0.078,
+   "landcover 50": 0.397,
+   "landcover 60": 0.368,
+   "landcover 80": -0.036,
+   "landcover 90": 0.0
+  }
+ },
+ "1": {
+  "RSF terrain": {
+   "slope": -0.065,
+   "landslide risk": 0.097,
+   "near stream": 0.111,
+   "relief": -0.04,
+   "ridge": -0.052,
+   "valley": 0.025
+  },
+  "RSF + land cover": {
+   "slope": -0.142,
+   "landslide risk": 0.143,
+   "near stream": 0.057,
+   "relief": -0.001,
+   "ridge": -0.056,
+   "valley": 0.053,
+   "landcover 10": 0.379,
+   "landcover 20": -0.147,
+   "landcover 30": 0.414,
+   "landcover 40": 0.162,
+   "landcover 50": 0.431,
+   "landcover 60": 0.274,
+   "landcover 80": -0.007,
+   "landcover 90": 0.0
+  }
+ },
+ "2": {
+  "RSF terrain": {
+   "slope": -0.16,
+   "landslide risk": 0.082,
+   "near stream": 0.12,
+   "relief": -0.055,
+   "ridge": -0.006,
+   "valley": 0.048
+  },
+  "RSF + land cover": {
+   "slope": -0.247,
+   "landslide risk": 0.142,
+   "near stream": 0.064,
+   "relief": -0.01,
+   "ridge": -0.008,
+   "valley": 0.076,
+   "landcover 10": 0.417,
+   "landcover 20": -0.132,
+   "landcover 30": 0.368,
+   "landcover 40": 0.174,
+   "landcover 50": 0.503,
+   "landcover 60": 0.295,
+   "landcover 80": 0.032,
+   "landcover 90": 0.0
+  }
+ },
+ "3": {
+  "RSF terrain": {
+   "slope": -0.083,
+   "landslide risk": 0.115,
+   "near stream": 0.1,
+   "relief": -0.013,
+   "ridge": -0.047,
+   "valley": 0.003
+  },
+  "RSF + land cover": {
+   "slope": -0.149,
+   "landslide risk": 0.158,
+   "near stream": 0.055,
+   "relief": 0.027,
+   "ridge": -0.05,
+   "valley": 0.029,
+   "landcover 10": 0.354,
+   "landcover 20": -0.125,
+   "landcover 30": 0.365,
+   "landcover 40": 0.144,
+   "landcover 50": 0.444,
+   "landcover 60": 0.225,
+   "landcover 80": -0.043,
+   "landcover 90": 0.0
+  }
+ }
+}

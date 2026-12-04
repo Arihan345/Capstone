@@ -1,0 +1,57 @@
+Traceback (most recent call last):
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/mnt/dev--Capstone/a5/a5_hazard_newtiles_run.py", line 15, in <module>
+    else: la, lo = TG[k]; T = h.load_tile(h.C.RAW / f"Copernicus_DSM_COG_10_{k}_DEM.tif", (lo - 0.0001, la + 0.0001, lo + 0.9999, la + 1.0), k.replace("_00", ""))
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/mnt/dev--Capstone/a5/a5_hazard_transfer_newtiles.py", line 46, in load_tile
+    sl = (slice(mg, -mg), slice(mg, -mg)); dem = big[sl].copy(); stack = np.ascontiguousarray(stack_b[(slice(None),) + sl], dtype='float32'); fill = fillb[sl].copy(); del stack_b, big, fillb; import gc, tempfile; fn = tempfile.mktemp(suffix='.npy', dir='/tmp'); np.save(fn, stack); del stack; gc.collect(); stack = np.load(fn, mmap_mode='r')
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py", line 581, in save
+    format.write_array(fid, arr, allow_pickle=allow_pickle,
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/numpy/lib/format.py", line 754, in write_array
+    array.tofile(fp)
+OSError: Not enough free space to write 698892768 bytes
+Traceback (most recent call last):
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py", line 581, in save
+    format.write_array(fid, arr, allow_pickle=allow_pickle,
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/numpy/lib/format.py", line 754, in write_array
+    array.tofile(fp)
+OSError: [Errno 28] No space left on device
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/mnt/dev--Capstone/a5/a5_hazard_newtiles_run.py", line 15, in <module>
+    else: la, lo = TG[k]; T = h.load_tile(h.C.RAW / f"Copernicus_DSM_COG_10_{k}_DEM.tif", (lo - 0.0001, la + 0.0001, lo + 0.9999, la + 1.0), k.replace("_00", ""))
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/mnt/dev--Capstone/a5/a5_hazard_transfer_newtiles.py", line 46, in load_tile
+    sl = (slice(mg, -mg), slice(mg, -mg)); dem = big[sl].copy(); stack = np.ascontiguousarray(stack_b[(slice(None),) + sl], dtype='float32'); fill = fillb[sl].copy(); del stack_b, big, fillb; import gc, tempfile; fn = tempfile.mktemp(suffix='.npy', dir='/tmp'); np.save(fn, stack); del stack; gc.collect(); stack = np.load(fn, mmap_mode='r')
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py", line 579, in save
+    with file_ctx as fid:
+OSError: [Errno 28] No space left on device
+Traceback (most recent call last):
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py", line 581, in save
+    format.write_array(fid, arr, allow_pickle=allow_pickle,
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/numpy/lib/format.py", line 754, in write_array
+    array.tofile(fp)
+OSError: [Errno 28] No space left on device
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/mnt/dev--Capstone/a5/a5_hazard_newtiles_run.py", line 15, in <module>
+    else: la, lo = TG[k]; T = h.load_tile(h.C.RAW / f"Copernicus_DSM_COG_10_{k}_DEM.tif", (lo - 0.0001, la + 0.0001, lo + 0.9999, la + 1.0), k.replace("_00", ""))
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/mnt/dev--Capstone/a5/a5_hazard_transfer_newtiles.py", line 46, in load_tile
+    sl = (slice(mg, -mg), slice(mg, -mg)); dem = big[sl].copy(); stack = np.ascontiguousarray(stack_b[(slice(None),) + sl], dtype='float32'); fill = fillb[sl].copy(); del stack_b, big, fillb; import gc, tempfile; fn = tempfile.mktemp(suffix='.npy', dir='/tmp'); np.save(fn, stack); del stack; gc.collect(); stack = np.load(fn, mmap_mode='r')
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/numpy/lib/_npyio_impl.py", line 579, in save
+    with file_ctx as fid:
+OSError: [Errno 28] No space left on device
+skip N31_00_E078_00
+skip N32_00_E077_00
+skip N32_00_E078_00
+Traceback (most recent call last):
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/mnt/dev--Capstone/a5/a5_hazard_newtiles_run.py", line 28, in <module>
+    df = pd.DataFrame(rows); print(df.groupby(["target", "variant", "model"])[["transfer_auc", "in_region_auc", "reverse_auc"]].agg(["mean", "std"]).round(3).to_string())
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/pandas/core/frame.py", line 9210, in groupby
+    return DataFrameGroupBy(
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/pandas/core/groupby/groupby.py", line 1331, in __init__
+    grouper, exclusions, obj = get_grouper(
+  File "/sessions/rcw-013vnmz3cbyasyd9usqz5yke/tmp/ve/lib/python3.10/site-packages/pandas/core/groupby/grouper.py", line 1043, in get_grouper
+    raise KeyError(gpr)
+KeyError: 'target'

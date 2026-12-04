@@ -1,0 +1,35 @@
+{
+ "Hand-set": {
+  "n": 24,
+  "cost_ratio_median": 0.32080068010336993,
+  "cheaper_share": 1.0,
+  "risk_lower_share": 0.75,
+  "flood_lower_share": 0.375,
+  "people_lower_share": 0.7916666666666666,
+  "dev_median": 138.19073254939218,
+  "real_dev_median": 14.382658467641182,
+  "beats_real_on_all": 0.0
+ },
+ "Learned (A1)": {
+  "n": 24,
+  "cost_ratio_median": 0.3100928768941129,
+  "cheaper_share": 1.0,
+  "risk_lower_share": 0.75,
+  "flood_lower_share": 0.3333333333333333,
+  "people_lower_share": 0.875,
+  "dev_median": 126.43551006829568,
+  "real_dev_median": 14.382658467641182,
+  "beats_real_on_all": 0.0
+ },
+ "Risk-averse": {
+  "n": 24,
+  "cost_ratio_median": 0.30826385447450555,
+  "cheaper_share": 1.0,
+  "risk_lower_share": 0.75,
+  "flood_lower_share": 0.375,
+  "people_lower_share": 0.8333333333333334,
+  "dev_median": 169.13405553958466,
+  "real_dev_median": 14.382658467641182,
+  "beats_real_on_all": 0.0
+ }
+}

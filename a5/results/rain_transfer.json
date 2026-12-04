@@ -1,0 +1,41 @@
+{
+ "design": "leave-one-region-out; fit on events outside the region, test on events inside it; same events, controls and model as a3_rain.py",
+ "regions": {
+  "Himachal Pradesh": {
+   "n_test": 103,
+   "auc_rain": 0.80873786407767,
+   "auc_season": 0.6113592233009709,
+   "gain": 0.19737864077669903,
+   "gain_sd_over_seeds": 0.01586643634947363,
+   "seeds_interval_above_zero": 5,
+   "seeds": 5,
+   "top1_rain": 0.3825242718446602,
+   "top1_season": 0.06796116504854369,
+   "transfers": true
+  },
+  "Jammu and Kashmir": {
+   "n_test": 121,
+   "auc_rain": 0.7545454545454546,
+   "auc_season": 0.5573553719008265,
+   "gain": 0.1971900826446281,
+   "gain_sd_over_seeds": 0.013759151663195425,
+   "seeds_interval_above_zero": 5,
+   "seeds": 5,
+   "top1_rain": 0.3421487603305785,
+   "top1_season": 0.06115702479338843,
+   "transfers": true
+  },
+  "Uttarakhand": {
+   "n_test": 92,
+   "auc_rain": 0.807608695652174,
+   "auc_season": 0.6257608695652175,
+   "gain": 0.18184782608695652,
+   "gain_sd_over_seeds": 0.016567620788789615,
+   "seeds_interval_above_zero": 5,
+   "seeds": 5,
+   "top1_rain": 0.32608695652173914,
+   "top1_season": 0.07826086956521738,
+   "transfers": true
+  }
+ }
+}

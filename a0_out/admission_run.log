@@ -1,0 +1,15 @@
+terrain stack (14, 3739, 3183)
+GLiM classes kept (>=1% of the box): ['mt', 'pa', 'sc', 'sm', 'ss', 'su']
+permanent water cells in the tile: 87770
+seed 0 baseline AUC 0.828 {'landcover': 0.003, 'soil': 0.001, 'geology': 0.021, 'water': 0.002}
+seed 1 baseline AUC 0.848 {'landcover': -0.003, 'soil': 0.022, 'geology': -0.009, 'water': 0.016}
+seed 2 baseline AUC 0.793 {'landcover': -0.01, 'soil': 0.034, 'geology': 0.011, 'water': 0.041}
+seed 3 baseline AUC 0.902 {'landcover': 0.001, 'soil': 0.003, 'geology': 0.006, 'water': -0.005}
+seed 4 baseline AUC 0.879 {'landcover': 0.002, 'soil': 0.017, 'geology': 0.008, 'water': 0.016}
+       block  layers  baseline_auc  seed_sd  mean_gain  gain_sd  seeds_positive  admitted
+0  landcover       8        0.8499   0.0428    -0.0015   0.0055               3     False
+1       soil       6        0.8499   0.0428     0.0155   0.0139               5     False
+2    geology       6        0.8499   0.0428     0.0074   0.0106               4     False
+3      water       1        0.8499   0.0428     0.0141   0.0178               4     False
+
+A block that fails stays out of the hazard model unless a stakeholder lens needs it; the report says which rule applied.

@@ -1,0 +1,109 @@
+{
+ "n_landslides": 205,
+ "n_features": 14,
+ "features": [
+  "elevation",
+  "slope",
+  "curvature",
+  "tri",
+  "aspect_sin",
+  "aspect_cos",
+  "flow_acc_log",
+  "twi",
+  "plan_curv",
+  "profile_curv",
+  "relief",
+  "tpi",
+  "spi_log",
+  "dist_stream"
+ ],
+ "spatial_cv": {
+  "rf": {
+   "auc": {
+    "mean": 0.872,
+    "std": 0.015
+   },
+   "pr_auc": {
+    "mean": 0.839,
+    "std": 0.03
+   },
+   "brier": {
+    "mean": 0.146,
+    "std": 0.009
+   }
+  },
+  "xgb": {
+   "auc": {
+    "mean": 0.856,
+    "std": 0.022
+   },
+   "pr_auc": {
+    "mean": 0.805,
+    "std": 0.047
+   },
+   "brier": {
+    "mean": 0.167,
+    "std": 0.014
+   }
+  }
+ },
+ "importances": [
+  [
+   "elevation",
+   0.176
+  ],
+  [
+   "tri",
+   0.134
+  ],
+  [
+   "slope",
+   0.134
+  ],
+  [
+   "relief",
+   0.131
+  ],
+  [
+   "dist_stream",
+   0.061
+  ],
+  [
+   "spi_log",
+   0.059
+  ],
+  [
+   "aspect_cos",
+   0.052
+  ],
+  [
+   "curvature",
+   0.044
+  ],
+  [
+   "twi",
+   0.043
+  ],
+  [
+   "profile_curv",
+   0.04
+  ],
+  [
+   "tpi",
+   0.039
+  ],
+  [
+   "aspect_sin",
+   0.038
+  ],
+  [
+   "plan_curv",
+   0.035
+  ],
+  [
+   "flow_acc_log",
+   0.014
+  ]
+ ],
+ "trained_on": "410 samples (205 landslide, 205 non-landslide)"
+}

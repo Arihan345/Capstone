@@ -1,0 +1,21 @@
+pair,holder,forced_pick_of,regret
+0,Planner,PWD engineer,0.11151415190717623
+0,Planner,Disaster management,0.11151415190717623
+0,Planner,Environment department,0.007231485226179446
+0,Planner,Local community,0.0
+0,PWD engineer,Planner,0.05718581570530101
+0,PWD engineer,Disaster management,0.0
+0,PWD engineer,Environment department,0.06971928226121082
+0,PWD engineer,Local community,0.05718581570530101
+0,Disaster management,Planner,0.030447105027428423
+0,Disaster management,PWD engineer,0.0
+0,Disaster management,Environment department,0.04206917255714954
+0,Disaster management,Local community,0.030447105027428423
+0,Environment department,Planner,0.00047982265223245335
+0,Environment department,PWD engineer,0.2299426279439618
+0,Environment department,Disaster management,0.2299426279439618
+0,Environment department,Local community,0.00047982265223245335
+0,Local community,Planner,0.0
+0,Local community,PWD engineer,0.06948632150473871
+0,Local community,Disaster management,0.06948632150473871
+0,Local community,Environment department,0.010925442364671967

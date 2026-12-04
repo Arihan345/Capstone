@@ -1,0 +1,346 @@
+[
+ {
+  "id": "dem_glo30",
+  "name": "Copernicus GLO-30 DEM, tile N32 E076",
+  "origin": "Copernicus DEM (AWS Open Data / ESA)",
+  "licence": "Copernicus DEM licence: free use with attribution",
+  "files": [
+   "Copernicus_DSM_COG_10_N32_00_E076_00_DEM.tif"
+  ],
+  "resolution": "30 m",
+  "tier": 1,
+  "feeds": "all terrain features",
+  "fetch": "manual (done)",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/Copernicus_DSM_COG_10_N32_00_E076_00_DEM.tif",
+    "bytes": 41840703,
+    "sha256": "6713f118440ac3760728e25c8f4dbf5953286bea91cfc50fc7a7a6e4939f8389",
+    "retrieved": "2026-10-12",
+    "crs": "EPSG:4326",
+    "shape": [
+     3600,
+     3600
+    ],
+    "bounds": [
+     75.99986,
+     32.00014,
+     76.99986,
+     33.00014
+    ]
+   }
+  ]
+ },
+ {
+  "id": "osm_roads",
+  "name": "OpenStreetMap roads, tile 76-77 E 32-33 N",
+  "origin": "OSM via Overpass API",
+  "licence": "ODbL 1.0, attribution to OpenStreetMap contributors",
+  "files": [
+   "osm_roads_tile.json"
+  ],
+  "resolution": "vector",
+  "tier": 1,
+  "feeds": "A1 training and testing",
+  "fetch": "python fetch_osm_roads.py",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/osm_roads_tile.json",
+    "bytes": 5369833,
+    "sha256": "f02e5d59ebc256656e826af6bbe9c7e0da25b864c91e8b91e44ee3467769a1a3",
+    "retrieved": "2026-11-03"
+   }
+  ]
+ },
+ {
+  "id": "worldcover",
+  "name": "ESA WorldCover 2021 v200",
+  "origin": "ESA WorldCover (AWS S3 COG)",
+  "licence": "CC BY 4.0",
+  "files": [
+   "worldcover_tile.tif"
+  ],
+  "resolution": "10 m (resampled to 30 m)",
+  "tier": 1,
+  "feeds": "A1 land-cover factor, hazard",
+  "fetch": "python fetch_worldcover.py",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/worldcover_tile.tif",
+    "bytes": 1565013,
+    "sha256": "267d0201252010a4d544a2a36a6c7568dfb7d9e2f544bdc0f759b632790eb1bf",
+    "retrieved": "2026-11-03",
+    "crs": "EPSG:4326",
+    "shape": [
+     3600,
+     3600
+    ],
+    "bounds": [
+     75.9999,
+     32.0001,
+     76.9999,
+     33.0
+    ]
+   }
+  ]
+ },
+ {
+  "id": "hp_landslides",
+  "name": "Himachal Pradesh landslide inventory",
+  "origin": "Compiled inventory in data/raw/hp_landslides.csv (original publisher not recorded in this repo)",
+  "licence": "VERIFY (unknown): research use only until confirmed",
+  "files": [
+   "hp_landslides.csv"
+  ],
+  "resolution": "point",
+  "tier": 1,
+  "feeds": "hazard model",
+  "fetch": "manual (done)",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/hp_landslides.csv",
+    "bytes": 494497,
+    "sha256": "74c6eab69fbff561549204090c4e36cc12ec1e2f502e9248c17cad255fd18975",
+    "retrieved": "2026-10-12"
+   }
+  ]
+ },
+ {
+  "id": "nasa_glc",
+  "name": "NASA Global Landslide Catalog (export)",
+  "origin": "NASA Open Data Portal",
+  "licence": "NASA open data: free use with citation (VERIFY wording before publication)",
+  "files": [
+   "Global_Landslide_Catalog_Export_rows.csv"
+  ],
+  "resolution": "point, dated, 1 to 50 km location accuracy",
+  "tier": 1,
+  "feeds": "A3 dated events",
+  "fetch": "manual (done)",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/Global_Landslide_Catalog_Export_rows.csv",
+    "bytes": 8479717,
+    "sha256": "2c4898899dd4f373c4320e121c5b655ebb5394d431fa42e57ec4828d07d48b04",
+    "retrieved": "2026-10-12"
+   }
+  ]
+ },
+ {
+  "id": "hma_landslides",
+  "name": "HMA Landslide Catalog v2 (point, polygon)",
+  "origin": "NASA / HiMAT product; every row is imported from the NASA GLC",
+  "licence": "same as NASA GLC",
+  "files": [
+   "HMA_LS_Cat_2-20261012_200950/HMA_LS_Cat_point_v02.0.shp",
+   "HMA_LS_Cat_2-20261012_200950/HMA_LS_Cat_point_v02.0.dbf"
+  ],
+  "resolution": "point, dated 1990-2018",
+  "tier": 1,
+  "feeds": "A3 dated events (adds 2017-2018)",
+  "fetch": "manual (done)",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/HMA_LS_Cat_2-20261012_200950/HMA_LS_Cat_point_v02.0.shp",
+    "bytes": 78528,
+    "sha256": "e51936ac847a99b122697d9ba8ba550875a6913300ce2024083fb35ae852cebb",
+    "retrieved": "2026-10-12"
+   },
+   {
+    "path": "data/raw/HMA_LS_Cat_2-20261012_200950/HMA_LS_Cat_point_v02.0.dbf",
+    "bytes": 7037074,
+    "sha256": "9b7b82dab78f36afdae5a678173c18ff6634f42087bc3249ed8ecf0a60e73d7b",
+    "retrieved": "2026-10-12"
+   }
+  ]
+ },
+ {
+  "id": "ref_roads",
+  "name": "10 reference roads, Dharamshala",
+  "origin": "derived from OSM by fetch_roads.py",
+  "licence": "ODbL (derived)",
+  "files": [
+   "ref_roads.json"
+  ],
+  "resolution": "vector",
+  "tier": 1,
+  "feeds": "calibration and baseline only",
+  "fetch": "python fetch_roads.py",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/ref_roads.json",
+    "bytes": 130257,
+    "sha256": "adeb9b14eaf2e84026b2b418e414c8d3342e7b0bb7f17524b5318e5583804544",
+    "retrieved": "2026-10-13"
+   }
+  ]
+ },
+ {
+  "id": "rain_era5",
+  "name": "ERA5 daily rainfall per landslide cell, 2006-2018",
+  "origin": "ECMWF ERA5 reanalysis via the Open-Meteo archive API",
+  "licence": "VERIFY: ERA5 is CC BY 4.0; Open-Meteo free tier is non-commercial",
+  "files": [
+   "rain_era5_cells.json"
+  ],
+  "resolution": "0.25 degree, daily",
+  "tier": 1,
+  "feeds": "A3",
+  "fetch": "python fetch_rain_events.py",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/rain_era5_cells.json",
+    "bytes": 3960666,
+    "sha256": "abbc887482ac349e8518cf1025c500e51f04af53a6ddad48157718280dd64afc",
+    "retrieved": "2026-11-12"
+   }
+  ]
+ },
+ {
+  "id": "osm_context",
+  "name": "OSM buildings (study area), places, bridges, hospitals and schools",
+  "origin": "OSM via Overpass API",
+  "licence": "ODbL 1.0",
+  "files": [
+   "osm_context.json"
+  ],
+  "resolution": "vector",
+  "tier": 2,
+  "feeds": "A2 exposure weight",
+  "fetch": "python fetch_osm_context.py",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/osm_context.json",
+    "bytes": 417615,
+    "sha256": "ff0a8dc03e6f65fa731fed95deaab2ba39cd789d6b0b3c2c339cc42ecfa2ef85",
+    "retrieved": "2026-11-12"
+   }
+  ]
+ },
+ {
+  "id": "damage_records",
+  "name": "PWD / SDMA road damage and closure records (lon, lat, count)",
+  "origin": "HP PWD / SDMA (via Dr. Chopra)",
+  "licence": "to be agreed",
+  "files": [
+   "damage_records.csv"
+  ],
+  "resolution": "tabular",
+  "tier": 2,
+  "feeds": "A2 validation",
+  "fetch": "you supply",
+  "status": "missing",
+  "file_records": []
+ },
+ {
+  "id": "soil",
+  "name": "SoilGrids (clay, sand, depth to bedrock)",
+  "origin": "ISRIC",
+  "licence": "CC BY 4.0 (VERIFY)",
+  "files": [
+   "soilgrids_tile.npz"
+  ],
+  "resolution": "250 m",
+  "tier": 2,
+  "feeds": "hazard (admission test pending)",
+  "fetch": "python fetch_soil.py",
+  "status": "have",
+  "file_records": [
+   {
+    "path": "data/raw/soilgrids_tile.npz",
+    "bytes": 37339896,
+    "sha256": "26322aa5cd15e586d432f77eef819d0231e5efcbda4d3578a3bcf19448429a54",
+    "retrieved": "2026-11-12"
+   }
+  ]
+ },
+ {
+  "id": "geology",
+  "name": "GSI geology / GLiM lithology, faults",
+  "origin": "GSI Bhukosh / Univ. Hamburg",
+  "licence": "VERIFY",
+  "files": [],
+  "resolution": "vector",
+  "tier": 2,
+  "feeds": "hazard",
+  "fetch": "not fetched",
+  "status": "missing",
+  "file_records": []
+ },
+ {
+  "id": "pmgsy",
+  "name": "PMGSY road network",
+  "origin": "OMMS / PMGSY portal",
+  "licence": "VERIFY",
+  "files": [],
+  "resolution": "vector",
+  "tier": 2,
+  "feeds": "A1 training",
+  "fetch": "not fetched",
+  "status": "missing",
+  "file_records": []
+ },
+ {
+  "id": "buildings_pop",
+  "name": "Building footprints and population",
+  "origin": "OSM buildings, WorldPop",
+  "licence": "ODbL / CC BY 4.0",
+  "files": [],
+  "resolution": "vector / 100 m",
+  "tier": 2,
+  "feeds": "A2 exposure",
+  "fetch": "not fetched",
+  "status": "missing",
+  "file_records": []
+ },
+ {
+  "id": "pwd_rates",
+  "name": "HP PWD schedule of rates (JSON of A2 rates, see a2_eval --rates)",
+  "origin": "HP PWD (via Dr. Chopra)",
+  "licence": "to be agreed",
+  "files": [
+   "pwd_rates.json"
+  ],
+  "resolution": "tabular",
+  "tier": 2,
+  "feeds": "A2",
+  "fetch": "you supply",
+  "status": "missing",
+  "file_records": []
+ },
+ {
+  "id": "sentinel",
+  "name": "Sentinel-1/2 scene stacks",
+  "origin": "Copernicus Data Space",
+  "licence": "free, open (Copernicus)",
+  "files": [],
+  "resolution": "10 m",
+  "tier": 2,
+  "feeds": "A0 scar mapping",
+  "fetch": "not fetched",
+  "status": "missing",
+  "file_records": []
+ },
+ {
+  "id": "second_region",
+  "name": "Second region DEM, roads, land cover",
+  "origin": "same sources as above",
+  "licence": "same",
+  "files": [],
+  "resolution": "30 m",
+  "tier": 2,
+  "feeds": "A5",
+  "fetch": "not fetched",
+  "status": "missing",
+  "file_records": []
+ }
+]

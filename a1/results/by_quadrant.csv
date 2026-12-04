@@ -1,0 +1,5 @@
+quad,Calibrated on 10 study-area roads,Hand-set weights,"Hand-set, no hazard term",Learned: terrain,Learned: terrain + land cover,"Learned: terrain + land cover, no built-up or bare (circularity check)","Learned: terrain + land cover, no hazard layer","Learned: terrain, no hazard layer",Shortest (distance only)
+0,0.284,0.268,0.281,0.177,0.332,0.257,0.345,0.178,0.173
+1,0.261,0.287,0.314,0.274,0.478,0.44,0.498,0.263,0.205
+2,0.345,0.44,0.443,0.435,0.448,0.422,0.447,0.415,0.199
+3,0.478,0.5,0.485,0.498,0.614,0.644,0.634,0.493,0.184

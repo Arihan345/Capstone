@@ -1,0 +1,79 @@
+[   11s] home: layers (3739, 3183) road points 216702
+[   43s] N32_E077: grid (3769, 3219), 215 recorded landslides, 4.5% edge fill masked, elevation p1-p99 1879-5863 m
+[  158s] N32_E077 layers built (3769, 3219) land cover classes [0, 10, 30, 40, 50, 60, 70, 80, 100]
+[  159s] N32_E077 roads converted: 1043
+[  160s] N32_E077 network 43860 nodes 1043 roads
+[  167s] N32_E077 seed 0 quad 0: 14 trips, 17162 in-region training points
+[  171s] N32_E077 seed 0 quad 1: 14 trips, 44278 in-region training points
+[  175s] N32_E077 seed 0 quad 2: 13 trips, 37962 in-region training points
+[  179s] N32_E077 seed 0 quad 3: 14 trips, 48600 in-region training points
+[  184s] N32_E077 seed 1 quad 0: 13 trips, 17162 in-region training points
+[  188s] N32_E077 seed 1 quad 1: 14 trips, 44278 in-region training points
+[  192s] N32_E077 seed 1 quad 2: 13 trips, 37962 in-region training points
+[  196s] N32_E077 seed 1 quad 3: 15 trips, 48600 in-region training points
+[  202s] N32_E077 seed 2 quad 0: 14 trips, 17162 in-region training points
+[  206s] N32_E077 seed 2 quad 1: 14 trips, 44278 in-region training points
+[  209s] N32_E077 seed 2 quad 2: 11 trips, 37962 in-region training points
+[  213s] N32_E077 seed 2 quad 3: 14 trips, 48600 in-region training points
+[  249s] N31_E078: grid (3798, 3286), 88 recorded landslides, 6.0% edge fill masked, elevation p1-p99 1788-5865 m
+[  348s] N31_E078 layers built (3798, 3286) land cover classes [0, 10, 20, 30, 40, 50, 60, 70, 80, 100]
+[  351s] N31_E078 roads converted: 653
+[  351s] N31_E078 network 45517 nodes 653 roads
+[  357s] N31_E078 seed 0 quad 0: 14 trips, 42988 in-region training points
+[  360s] N31_E078 seed 0 quad 1: 14 trips, 47710 in-region training points
+[  364s] N31_E078 seed 0 quad 2: 13 trips, 43309 in-region training points
+[  368s] N31_E078 seed 0 quad 3: 10 trips, 36786 in-region training points
+[  373s] N31_E078 seed 1 quad 0: 15 trips, 42988 in-region training points
+[  378s] N31_E078 seed 1 quad 1: 15 trips, 47710 in-region training points
+[  382s] N31_E078 seed 1 quad 2: 14 trips, 43309 in-region training points
+[  386s] N31_E078 seed 1 quad 3: 12 trips, 36786 in-region training points
+[  391s] N31_E078 seed 2 quad 0: 12 trips, 42988 in-region training points
+[  396s] N31_E078 seed 2 quad 1: 15 trips, 47710 in-region training points
+[  400s] N31_E078 seed 2 quad 2: 12 trips, 43309 in-region training points
+[  403s] N31_E078 seed 2 quad 3: 10 trips, 36786 in-region training points
+[  433s] N32_E078: grid (3800, 3255), 18 recorded landslides, 6.2% edge fill masked, elevation p1-p99 3503-6086 m
+[  523s] N32_E078 layers built (3800, 3255) land cover classes [0, 10, 30, 40, 50, 60, 70, 80, 90, 100]
+[  524s] N32_E078 roads converted: 487
+[  524s] N32_E078 network 37347 nodes 487 roads
+[  530s] N32_E078 seed 0 quad 0: 11 trips, 40125 in-region training points
+[  534s] N32_E078 seed 0 quad 1: 15 trips, 26049 in-region training points
+[  538s] N32_E078 seed 0 quad 2: 13 trips, 50026 in-region training points
+[  541s] N32_E078 seed 0 quad 3: 10 trips, 39529 in-region training points
+[  547s] N32_E078 seed 1 quad 0: 13 trips, 40125 in-region training points
+[  551s] N32_E078 seed 1 quad 1: 14 trips, 26049 in-region training points
+[  555s] N32_E078 seed 1 quad 2: 12 trips, 50026 in-region training points
+[  559s] N32_E078 seed 1 quad 3: 13 trips, 39529 in-region training points
+[  565s] N32_E078 seed 2 quad 0: 9 trips, 40125 in-region training points
+[  569s] N32_E078 seed 2 quad 1: 14 trips, 26049 in-region training points
+[  574s] N32_E078 seed 2 quad 2: 13 trips, 50026 in-region training points
+[  577s] N32_E078 seed 2 quad 3: 10 trips, 39529 in-region training points
+        tile                               method  f150_mean  sd_over_seeds  n_trips
+0   N31_E078    Calibrated on 10 study-area roads      0.358          0.011      156
+1   N31_E078                     Hand-set weights      0.560          0.032      156
+2   N31_E078         Learned, in-region (ceiling)      0.539          0.030      156
+3   N31_E078  Learned, transferred from home tile      0.557          0.032      156
+4   N31_E078             Shortest (distance only)      0.192          0.025      156
+5   N32_E077    Calibrated on 10 study-area roads      0.258          0.024      163
+6   N32_E077                     Hand-set weights      0.267          0.020      163
+7   N32_E077         Learned, in-region (ceiling)      0.321          0.019      163
+8   N32_E077  Learned, transferred from home tile      0.383          0.009      163
+9   N32_E077             Shortest (distance only)      0.219          0.028      163
+10  N32_E078    Calibrated on 10 study-area roads      0.215          0.015      147
+11  N32_E078                     Hand-set weights      0.432          0.024      147
+12  N32_E078         Learned, in-region (ceiling)      0.458          0.010      147
+13  N32_E078  Learned, transferred from home tile      0.461          0.015      147
+14  N32_E078             Shortest (distance only)      0.193          0.036      147
+        tile                                    a                             b  mean_diff  ci_lo  ci_hi  seed_sd  seeds_a_wins  seeds  n_pairs
+0   N31_E078  Learned, transferred from home tile              Hand-set weights     -0.003 -0.021  0.015    0.013             1      3      156
+1   N31_E078  Learned, transferred from home tile      Shortest (distance only)      0.368  0.316  0.419    0.052             3      3      156
+2   N31_E078  Learned, transferred from home tile  Learned, in-region (ceiling)      0.018  0.004  0.033    0.009             3      3      156
+3   N31_E078         Learned, in-region (ceiling)              Hand-set weights     -0.021 -0.036 -0.008    0.005             0      3      156
+4   N32_E077  Learned, transferred from home tile              Hand-set weights      0.115  0.086  0.146    0.015             3      3      163
+5   N32_E077  Learned, transferred from home tile      Shortest (distance only)      0.163  0.122  0.204    0.032             3      3      163
+6   N32_E077  Learned, transferred from home tile  Learned, in-region (ceiling)      0.061  0.043  0.079    0.020             3      3      163
+7   N32_E077         Learned, in-region (ceiling)              Hand-set weights      0.054  0.035  0.075    0.015             3      3      163
+8   N32_E078  Learned, transferred from home tile              Hand-set weights      0.029  0.002  0.057    0.029             3      3      147
+9   N32_E078  Learned, transferred from home tile      Shortest (distance only)      0.267  0.217  0.319    0.039             3      3      147
+10  N32_E078  Learned, transferred from home tile  Learned, in-region (ceiling)      0.003 -0.021  0.026    0.006             2      3      147
+11  N32_E078         Learned, in-region (ceiling)              Hand-set weights      0.026 -0.003  0.055    0.024             3      3      147
+[  577s] done

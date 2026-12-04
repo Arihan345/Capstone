@@ -1,0 +1,16 @@
+tile,method,f150_mean,sd_over_seeds,n_trips
+N30_E077,Calibrated on 10 study-area roads,0.264,0.03,350
+N30_E077,Hand-set weights,0.313,0.014,350
+N30_E077,"Learned, in-region (ceiling)",0.368,0.029,350
+N30_E077,"Learned, transferred from home tile",0.387,0.026,350
+N30_E077,Shortest (distance only),0.187,0.017,350
+N31_E076,Calibrated on 10 study-area roads,0.241,0.022,367
+N31_E076,Hand-set weights,0.265,0.021,367
+N31_E076,"Learned, in-region (ceiling)",0.357,0.007,367
+N31_E076,"Learned, transferred from home tile",0.335,0.011,367
+N31_E076,Shortest (distance only),0.169,0.003,367
+N31_E077,Calibrated on 10 study-area roads,0.355,0.023,352
+N31_E077,Hand-set weights,0.457,0.03,352
+N31_E077,"Learned, in-region (ceiling)",0.411,0.033,352
+N31_E077,"Learned, transferred from home tile",0.409,0.03,352
+N31_E077,Shortest (distance only),0.218,0.018,352

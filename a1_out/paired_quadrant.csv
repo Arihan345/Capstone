@@ -1,0 +1,11 @@
+a,b,mean_diff,ci_lo,ci_hi,seed_sd,seeds_a_wins,n_pairs,win_rate
+Learned: terrain + land cover,Hand-set weights,0.084,0.068,0.101,0.021,5,575,0.67
+Learned: terrain + land cover,Shortest (distance only),0.271,0.246,0.296,0.023,5,575,0.803
+Learned: terrain + land cover,Learned: terrain,0.11,0.095,0.126,0.018,5,575,0.706
+"Learned: terrain + land cover, no built-up or bare (circularity check)",Hand-set weights,0.064,0.049,0.08,0.019,5,575,0.637
+"Learned: terrain + land cover, no built-up or bare (circularity check)","Learned: terrain, no hazard layer",0.102,0.089,0.116,0.009,5,575,0.717
+Learned: terrain + land cover,"Learned: terrain + land cover, no hazard layer",-0.019,-0.027,-0.012,0.008,0,575,0.419
+Learned: terrain,Hand-set weights,-0.026,-0.038,-0.014,0.018,0,575,0.483
+Learned: terrain + land cover,Calibrated on 10 study-area roads,0.112,0.09,0.135,0.004,5,575,0.664
+Hand-set weights,"Hand-set, no hazard term",-0.005,-0.013,0.002,0.014,1,575,0.504
+Hand-set weights,Shortest (distance only),0.187,0.164,0.21,0.025,5,575,0.708

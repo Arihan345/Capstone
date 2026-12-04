@@ -1,0 +1,130 @@
+{
+ "by_route": {
+  "Access-first": {
+   "n": 12,
+   "old_cost_ratio": 0.24937484703033963,
+   "new_cost_ratio": 0.6822635263783988,
+   "new_cost_with_hp_ratio": 0.6420711199862525,
+   "cheaper_old": 1.0,
+   "cheaper_new": 0.9166666666666666,
+   "cheaper_new_hp": 0.9166666666666666,
+   "hp_per_km": 1.062556466318183,
+   "hp_per_km_real": 1.3051223260441036,
+   "len_ratio": 0.7487008442664136,
+   "feas_after": 1.1968734418356668
+  },
+  "Bypass settlements": {
+   "n": 12,
+   "old_cost_ratio": 0.2466349645008415,
+   "new_cost_ratio": 0.7039619435692921,
+   "new_cost_with_hp_ratio": 0.6428066197254885,
+   "cheaper_old": 1.0,
+   "cheaper_new": 0.9166666666666666,
+   "cheaper_new_hp": 0.9166666666666666,
+   "hp_per_km": 1.1785114300673878,
+   "hp_per_km_real": 1.3051223260441036,
+   "len_ratio": 0.8224091182494987,
+   "feas_after": 1.2022694903257227
+  },
+  "Environment-first": {
+   "n": 12,
+   "old_cost_ratio": 0.2881575462338134,
+   "new_cost_ratio": 0.6965436932844491,
+   "new_cost_with_hp_ratio": 0.6389600817464285,
+   "cheaper_old": 1.0,
+   "cheaper_new": 0.9166666666666666,
+   "cheaper_new_hp": 0.9166666666666666,
+   "hp_per_km": 0.852449341339335,
+   "hp_per_km_real": 1.3051223260441036,
+   "len_ratio": 0.8100823730140982,
+   "feas_after": 1.1963203672193585
+  },
+  "Flood-averse": {
+   "n": 12,
+   "old_cost_ratio": 0.23488072888316813,
+   "new_cost_ratio": 0.6695238958325042,
+   "new_cost_with_hp_ratio": 0.638791309934148,
+   "cheaper_old": 1.0,
+   "cheaper_new": 0.9166666666666666,
+   "cheaper_new_hp": 0.9166666666666666,
+   "hp_per_km": 1.1958715402193199,
+   "hp_per_km_real": 1.3051223260441036,
+   "len_ratio": 0.7748885479208519,
+   "feas_after": 1.2032025228755079
+  },
+  "Hand-set": {
+   "n": 12,
+   "old_cost_ratio": 0.2375513004301033,
+   "new_cost_ratio": 0.6843213805141464,
+   "new_cost_with_hp_ratio": 0.6418792614361236,
+   "cheaper_old": 1.0,
+   "cheaper_new": 0.9166666666666666,
+   "cheaper_new_hp": 0.9166666666666666,
+   "hp_per_km": 1.0515891951171663,
+   "hp_per_km_real": 1.3051223260441036,
+   "len_ratio": 0.7892563211508008,
+   "feas_after": 1.1925738040291323
+  },
+  "Learned (A1)": {
+   "n": 12,
+   "old_cost_ratio": 0.2534194680345455,
+   "new_cost_ratio": 0.6820688953639034,
+   "new_cost_with_hp_ratio": 0.6412923038316338,
+   "cheaper_old": 1.0,
+   "cheaper_new": 0.9166666666666666,
+   "cheaper_new_hp": 0.9166666666666666,
+   "hp_per_km": 1.0567066926037287,
+   "hp_per_km_real": 1.3051223260441036,
+   "len_ratio": 0.7935069046921168,
+   "feas_after": 1.1924548707595297
+  },
+  "Risk-averse": {
+   "n": 12,
+   "old_cost_ratio": 0.255384080861779,
+   "new_cost_ratio": 0.6567981235041297,
+   "new_cost_with_hp_ratio": 0.6390369275649017,
+   "cheaper_old": 1.0,
+   "cheaper_new": 0.9166666666666666,
+   "cheaper_new_hp": 0.9166666666666666,
+   "hp_per_km": 1.3390506528991695,
+   "hp_per_km_real": 1.3051223260441036,
+   "len_ratio": 0.7511528903117688,
+   "feas_after": 1.1859730461285938
+  },
+  "Shortest": {
+   "n": 12,
+   "old_cost_ratio": 0.22623891229219079,
+   "new_cost_ratio": 0.6055992665691479,
+   "new_cost_with_hp_ratio": 0.630174738411232,
+   "cheaper_old": 1.0,
+   "cheaper_new": 1.0,
+   "cheaper_new_hp": 1.0,
+   "hp_per_km": 1.2911784269464897,
+   "hp_per_km_real": 1.3051223260441036,
+   "len_ratio": 0.718959718790658,
+   "feas_after": 1.1859661806079718
+  }
+ },
+ "spearman_old_vs_new_mean": 0.5780781957506096,
+ "spearman_old_vs_new_hp_mean": 0.48262365029606413,
+ "real_roads": {
+  "cut_m3_per_km": 6035.525765582388,
+  "wall_rm_per_km": 149.5169947325052,
+  "cd_per_km": 3.389354417474539,
+  "cost_per_km_Rs_M": 32.57409882318037,
+  "hp_per_km": 1.3051223260441036,
+  "nh510_reference": {
+   "cut_m3_per_km": 70290,
+   "wall_rm_per_km": 909,
+   "cd_per_km": 5.0,
+   "cost_per_km_Rs_M": 117.5,
+   "source": "NHIDCL DPR NH-510 Sikkim km16-32.5 (2017), widening of a 2-lane NH"
+  }
+ },
+ "share_of_cost_real": {
+  "earthwork": 0.06971138386211542,
+  "walls": 0.1135920943339074,
+  "drainage": 0.15621978601585795,
+  "pavement": 0.6475555616165711
+ }
+}

@@ -1,0 +1,55 @@
+target,variant,kind,model,test,auc,sd,n_pos,seeds
+N31E078,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.514,0.049,155,5
+N31E078,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.795,0.003,1666,5
+N31E078,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.711,0.007,138,5
+N31E078,"13 features, no elevation",transfer,M0 INV,B23,0.607,0.007,155,5
+N31E078,"13 features, no elevation",transfer,M0 INV,GSI,0.502,0.011,1666,5
+N31E078,"13 features, no elevation",transfer,M0 INV,INV,0.447,0.009,138,5
+N31E078,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.539,0.01,155,5
+N31E078,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.706,0.008,1666,5
+N31E078,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.581,0.015,138,5
+N31E078,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.514,0.059,155,5
+N31E078,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.85,0.003,1666,5
+N31E078,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.787,0.013,138,5
+N31E078,14 features,transfer,M0 INV,B23,0.58,0.013,155,5
+N31E078,14 features,transfer,M0 INV,GSI,0.554,0.005,1666,5
+N31E078,14 features,transfer,M0 INV,INV,0.68,0.017,138,5
+N31E078,14 features,transfer,M2 INV+GSI+B23,B23,0.496,0.008,155,5
+N31E078,14 features,transfer,M2 INV+GSI+B23,GSI,0.79,0.004,1666,5
+N31E078,14 features,transfer,M2 INV+GSI+B23,INV,0.797,0.011,138,5
+N32E077,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.611,0.015,309,5
+N32E077,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.782,0.01,1160,5
+N32E077,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.66,0.023,216,5
+N32E077,"13 features, no elevation",transfer,M0 INV,B23,0.489,0.005,309,5
+N32E077,"13 features, no elevation",transfer,M0 INV,GSI,0.547,0.009,1160,5
+N32E077,"13 features, no elevation",transfer,M0 INV,INV,0.698,0.013,216,5
+N32E077,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.591,0.012,309,5
+N32E077,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.704,0.009,1160,5
+N32E077,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.664,0.02,216,5
+N32E077,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.698,0.005,309,5
+N32E077,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.851,0.006,1160,5
+N32E077,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.876,0.006,216,5
+N32E077,14 features,transfer,M0 INV,B23,0.668,0.003,309,5
+N32E077,14 features,transfer,M0 INV,GSI,0.56,0.012,1160,5
+N32E077,14 features,transfer,M0 INV,INV,0.884,0.011,216,5
+N32E077,14 features,transfer,M2 INV+GSI+B23,B23,0.715,0.014,309,5
+N32E077,14 features,transfer,M2 INV+GSI+B23,GSI,0.771,0.009,1160,5
+N32E077,14 features,transfer,M2 INV+GSI+B23,INV,0.883,0.004,216,5
+N32E078,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.513,0.033,100,5
+N32E078,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.811,0.003,626,5
+N32E078,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.833,0.031,18,5
+N32E078,"13 features, no elevation",transfer,M0 INV,B23,0.353,0.012,100,5
+N32E078,"13 features, no elevation",transfer,M0 INV,GSI,0.502,0.004,626,5
+N32E078,"13 features, no elevation",transfer,M0 INV,INV,0.817,0.008,18,5
+N32E078,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.308,0.011,100,5
+N32E078,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.696,0.007,626,5
+N32E078,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.922,0.01,18,5
+N32E078,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.594,0.018,100,5
+N32E078,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.891,0.006,626,5
+N32E078,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.936,0.018,18,5
+N32E078,14 features,transfer,M0 INV,B23,0.415,0.017,100,5
+N32E078,14 features,transfer,M0 INV,GSI,0.558,0.01,626,5
+N32E078,14 features,transfer,M0 INV,INV,0.909,0.02,18,5
+N32E078,14 features,transfer,M2 INV+GSI+B23,B23,0.383,0.022,100,5
+N32E078,14 features,transfer,M2 INV+GSI+B23,GSI,0.856,0.005,626,5
+N32E078,14 features,transfer,M2 INV+GSI+B23,INV,0.955,0.005,18,5

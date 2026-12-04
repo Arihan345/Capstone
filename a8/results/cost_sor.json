@@ -1,0 +1,181 @@
+{
+ "derived": {
+  "pavement_Rs_M_per_km": 12.58405225,
+  "wall_Rs_per_Rm": 17530.65,
+  "pipe_culvert_Rs": 95960.0
+ },
+ "sets": {
+  "NH-510 (reference)": {
+   "real_cost_per_km_Rs_M": 32.57409882318037,
+   "real_share": {
+    "cost_earthwork": 0.06971138386211542,
+    "cost_walls": 0.1135920943339074,
+    "cost_drainage": 0.15621978601585795,
+    "cost_pavement": 0.6475555616165711
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.6822635263783988,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.7039619435692921,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.6965436932844491,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.6695238958325042,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.6843213805141464,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.6820688953639034,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.6567981235041297,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.6055992665691479,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "SOR central (ordinary rock, pipe CD)": {
+   "real_cost_per_km_Rs_M": 18.481588577268376,
+   "real_share": {
+    "cost_earthwork": 0.13706095830090606,
+    "cost_walls": 0.1401989555550654,
+    "cost_drainage": 0.017516412156106737,
+    "cost_pavement": 0.6831415638001233
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.5998101260938352,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.6530428932051159,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.62267451398872,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.6078914172645151,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.6187868626497356,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.5998568925310834,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.56577687136585,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.5604917542898566,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "SOR soil (pipe CD)": {
+   "real_cost_per_km_Rs_M": 17.22047510864561,
+   "real_share": {
+    "cost_earthwork": 0.08135136291734574,
+    "cost_walls": 0.151259762058512,
+    "cost_drainage": 0.01880540365995416,
+    "cost_pavement": 0.7325114561591348
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.6219921250258496,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.6715321211347067,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.6444466253982122,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.6255696579502446,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.6368559060041838,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.6220419269129389,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.5897014568738366,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.5706560936468784,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "SOR hard rock (NH-510 CD rate)": {
+   "real_cost_per_km_Rs_M": 25.3798332622909,
+   "real_share": {
+    "cost_earthwork": 0.18264971825194332,
+    "cost_walls": 0.10086663599944828,
+    "cost_drainage": 0.20043224065903686,
+    "cost_pavement": 0.49716012248026326
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.6370320164938312,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.6725801319300713,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.6411801450227819,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.6303779849059519,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.6376309214636815,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.6339560249311046,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.6147008652460603,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.5792658636393342,
+     "cheaper_share": 1.0
+    }
+   }
+  }
+ }
+}

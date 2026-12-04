@@ -1,0 +1,36 @@
+stack (14, 3739, 3183)
+{'INV': 710, 'GSI': 3860, 'B23': 1111}
+road points 213259
+seed 0 {'M0/INV|far': 0.759, 'M0/INV|near': 0.765, 'M0/GSI|far': 0.581, 'M0/GSI|near': 0.711, 'M0/B23|far': 0.849, 'M0/B23|near': 0.71, 'M1/INV|far': 0.781, 'M1/INV|near': 0.754, 'M1/GSI|far': 0.81, 'M1/GSI|near': 0.804, 'M1/B23|far': 0.835, 'M1/B23|near': 0.717, 'M2/INV|far': 0.792, 'M2/INV|near': 0.741, 'M2/GSI|far': 0.807, 'M2/GSI|near': 0.782, 'M2/B23|far': 0.862, 'M2/B23|near': 0.778}
+seed 1 {'M0/INV|far': 0.815, 'M0/INV|near': 0.775, 'M0/GSI|far': 0.581, 'M0/GSI|near': 0.716, 'M0/B23|far': 0.836, 'M0/B23|near': 0.718, 'M1/INV|far': 0.817, 'M1/INV|near': 0.774, 'M1/GSI|far': 0.816, 'M1/GSI|near': 0.815, 'M1/B23|far': 0.826, 'M1/B23|near': 0.735, 'M2/INV|far': 0.811, 'M2/INV|near': 0.765, 'M2/GSI|far': 0.814, 'M2/GSI|near': 0.795, 'M2/B23|far': 0.853, 'M2/B23|near': 0.788}
+seed 2 {'M0/INV|far': 0.836, 'M0/INV|near': 0.77, 'M0/GSI|far': 0.581, 'M0/GSI|near': 0.715, 'M0/B23|far': 0.872, 'M0/B23|near': 0.695, 'M1/INV|far': 0.805, 'M1/INV|near': 0.758, 'M1/GSI|far': 0.813, 'M1/GSI|near': 0.806, 'M1/B23|far': 0.836, 'M1/B23|near': 0.705, 'M2/INV|far': 0.807, 'M2/INV|near': 0.75, 'M2/GSI|far': 0.81, 'M2/GSI|near': 0.783, 'M2/B23|far': 0.871, 'M2/B23|near': 0.769}
+seed 3 {'M0/INV|far': 0.785, 'M0/INV|near': 0.77, 'M0/GSI|far': 0.591, 'M0/GSI|near': 0.722, 'M0/B23|far': 0.866, 'M0/B23|near': 0.723, 'M1/INV|far': 0.824, 'M1/INV|near': 0.761, 'M1/GSI|far': 0.818, 'M1/GSI|near': 0.803, 'M1/B23|far': 0.839, 'M1/B23|near': 0.726, 'M2/INV|far': 0.83, 'M2/INV|near': 0.756, 'M2/GSI|far': 0.815, 'M2/GSI|near': 0.785, 'M2/B23|far': 0.869, 'M2/B23|near': 0.782}
+seed 4 {'M0/INV|far': 0.726, 'M0/INV|near': 0.773, 'M0/GSI|far': 0.584, 'M0/GSI|near': 0.721, 'M0/B23|far': 0.878, 'M0/B23|near': 0.717, 'M1/INV|far': 0.782, 'M1/INV|near': 0.761, 'M1/GSI|far': 0.819, 'M1/GSI|near': 0.808, 'M1/B23|far': 0.831, 'M1/B23|near': 0.719, 'M2/INV|far': 0.792, 'M2/INV|near': 0.748, 'M2/GSI|far': 0.819, 'M2/GSI|near': 0.783, 'M2/B23|far': 0.869, 'M2/B23|near': 0.778}
+        test           model  auc_mean  auc_sd  gain_vs_M0  seeds_positive  m0_seed_sd  passes_gain_rule
+0    B23|all          M0 INV    0.8514  0.0064      0.0000               0      0.0064             False
+1    B23|all      M1 INV+GSI    0.8021  0.0063     -0.0492               0      0.0064             False
+2    B23|all  M2 INV+GSI+B23    0.8632  0.0051      0.0119               5      0.0064              True
+3    B23|far          M0 INV    0.8603  0.0174      0.0000               0      0.0174             False
+4    B23|far      M1 INV+GSI    0.8336  0.0051     -0.0267               0      0.0174             False
+5    B23|far  M2 INV+GSI+B23    0.8646  0.0075      0.0042               3      0.0174             False
+6   B23|near          M0 INV    0.7125  0.0107      0.0000               0      0.0107             False
+7   B23|near      M1 INV+GSI    0.7204  0.0110      0.0079               5      0.0107             False
+8   B23|near  M2 INV+GSI+B23    0.7791  0.0068      0.0665               5      0.0107              True
+9    GSI|all          M0 INV    0.7252  0.0038      0.0000               0      0.0038             False
+10   GSI|all      M1 INV+GSI    0.8366  0.0028      0.1114               5      0.0038              True
+11   GSI|all  M2 INV+GSI+B23    0.8302  0.0030      0.1049               5      0.0038              True
+12   GSI|far          M0 INV    0.5836  0.0045      0.0000               0      0.0045             False
+13   GSI|far      M1 INV+GSI    0.8153  0.0037      0.2317               5      0.0045              True
+14   GSI|far  M2 INV+GSI+B23    0.8130  0.0045      0.2294               5      0.0045              True
+15  GSI|near          M0 INV    0.7169  0.0043      0.0000               0      0.0043             False
+16  GSI|near      M1 INV+GSI    0.8071  0.0049      0.0901               5      0.0043              True
+17  GSI|near  M2 INV+GSI+B23    0.7856  0.0053      0.0687               5      0.0043              True
+18   INV|all          M0 INV    0.8796  0.0049      0.0000               0      0.0049             False
+19   INV|all      M1 INV+GSI    0.8345  0.0052     -0.0451               0      0.0049             False
+20   INV|all  M2 INV+GSI+B23    0.8457  0.0056     -0.0339               0      0.0049             False
+21   INV|far          M0 INV    0.7843  0.0438      0.0000               0      0.0438             False
+22   INV|far      M1 INV+GSI    0.8018  0.0196      0.0175               4      0.0438             False
+23   INV|far  M2 INV+GSI+B23    0.8064  0.0158      0.0221               3      0.0438             False
+24  INV|near          M0 INV    0.7704  0.0036      0.0000               0      0.0036             False
+25  INV|near      M1 INV+GSI    0.7617  0.0073     -0.0088               0      0.0036             False
+26  INV|near  M2 INV+GSI+B23    0.7520  0.0089     -0.0184               0      0.0036             False

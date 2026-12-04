@@ -1,0 +1,22 @@
+{
+ "seed_sd_M0_INV": 0.0635,
+ "gain_SCAR_M2_vs_M0": [
+  0.114,
+  0.016,
+  0.015,
+  0.179,
+  0.03
+ ],
+ "gain_INV_M2_vs_M0": [
+  0.02,
+  0.019,
+  0.025,
+  -0.058,
+  -0.031
+ ],
+ "rule_a": false,
+ "rule_b": true,
+ "admitted": false,
+ "n_scar_points": 77,
+ "n_inv_points": 196
+}

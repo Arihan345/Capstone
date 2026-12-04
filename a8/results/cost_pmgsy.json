@@ -1,0 +1,483 @@
+{
+ "derived": {
+  "pavement_Rs_M_per_km": 4.72285,
+  "wall_Rs_per_Rm": 19994.4,
+  "pipe_culvert_Rs": 86640,
+  "slab_culvert_Rs": 741605.02
+ },
+ "sets": {
+  "NH-510 (reference)": {
+   "real_cost_per_km_Rs_M": 32.57409882318037,
+   "real_share": {
+    "cost_earthwork": 0.06971138386211542,
+    "cost_walls": 0.1135920943339074,
+    "cost_drainage": 0.15621978601585795,
+    "cost_pavement": 0.6475555616165711
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.6822635263783988,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.7039619435692921,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.6965436932844491,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.6695238958325042,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.6843213805141464,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.6820688953639034,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.6567981235041297,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.6055992665691479,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY central (ord. rock, pipe CD, SP:72 pavement)": {
+   "real_cost_per_km_Rs_M": 10.354119610100483,
+   "real_share": {
+    "cost_earthwork": 0.16869988948810147,
+    "cost_walls": 0.2865125929680933,
+    "cost_drainage": 0.028454220240103113,
+    "cost_pavement": 0.4609009526043724
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.4215341162375017,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.4585561508723726,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.45733049593134334,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.43434735892507714,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.45006003910620024,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.4242241561139579,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.39839859352479245,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.42516355054615784,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY soil": {
+   "real_cost_per_km_Rs_M": 9.62498264563203,
+   "real_share": {
+    "cost_earthwork": 0.12278377901224036,
+    "cost_walls": 0.3081698987236907,
+    "cost_drainage": 0.030556807572758995,
+    "cost_pavement": 0.49492420451718333
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.4300739248836665,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.4607654418850176,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.45987665082713763,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.43552642273810976,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.45692816748192966,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.43200973365460715,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.40963178582909243,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.43032202944470876,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY hard rock": {
+   "real_cost_per_km_Rs_M": 12.370957099875895,
+   "real_share": {
+    "cost_earthwork": 0.28415319304272146,
+    "cost_walls": 0.23567327010812383,
+    "cost_drainage": 0.023814848527729308,
+    "cost_pavement": 0.38619422883784943
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.40045910158596243,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.4528975394799015,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.43620575060643585,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.4228095404608584,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.4305289537253448,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.40499992489306325,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.3886881190626098,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.4126281267366203,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY central + slab CD": {
+   "real_cost_per_km_Rs_M": 12.559976306070062,
+   "real_share": {
+    "cost_earthwork": 0.1465965633293156,
+    "cost_walls": 0.23615724801489613,
+    "cost_drainage": 0.20018227454443582,
+    "cost_pavement": 0.37877206532622515
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.4857697227968549,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.536450069054275,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.5197585465226215,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.5080744422610701,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.51647071925607,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.4866941533582717,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.47753161452430426,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.48901613892842155,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY central, heavy NH-type pavement": {
+   "real_cost_per_km_Rs_M": 18.21532186010048,
+   "real_share": {
+    "cost_earthwork": 0.1067728203187708,
+    "cost_walls": 0.1629921503704722,
+    "cost_drainage": 0.016065897036458214,
+    "cost_pavement": 0.6931670483972856
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.5894817742615065,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.6454023076874621,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.6163379203564142,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.6007596661432724,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.611640767775981,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.5895253318013485,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.5612314573118697,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.553559545286364,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY central, pavement +20%": {
+   "real_cost_per_km_Rs_M": 11.298689610100482,
+   "real_share": {
+    "cost_earthwork": 0.1585822407254108,
+    "cost_walls": 0.2625212677271431,
+    "cost_drainage": 0.026033524750236903,
+    "cost_pavement": 0.5059961006381458
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.45146491800518873,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.495784471056116,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.4824327644063337,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.4690484001307491,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.4809388756942845,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.45389977895895994,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.42812983922395076,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.4543570482074025,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY 2025-proposed items (ord. rock)": {
+   "real_cost_per_km_Rs_M": 12.362141405124788,
+   "real_share": {
+    "cost_earthwork": 0.2493946738605866,
+    "cost_walls": 0.23703721116154974,
+    "cost_drainage": 0.023808299667245097,
+    "cost_pavement": 0.4277546690152513
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.4211056881198672,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.47309633983112087,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.45135212567891125,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.4431183904028959,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.45123731248561416,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.4250267318913007,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.40108583998192193,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.4305271940657356,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY 2025-proposed items (soil)": {
+   "real_cost_per_km_Rs_M": 10.83530511459632,
+   "real_share": {
+    "cost_earthwork": 0.16141403343309385,
+    "cost_walls": 0.27375968280880913,
+    "cost_drainage": 0.027163847550932714,
+    "cost_pavement": 0.48748032308007416
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.4386489411940959,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.47942447305865077,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.46903988530372226,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.45376862002189267,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.4676881387752221,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.4411688159943875,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.4152722810758549,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.44171716912846803,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY 2025-proposed items (hard rock)": {
+   "real_cost_per_km_Rs_M": 14.18095809467427,
+   "real_share": {
+    "cost_earthwork": 0.33558028753403524,
+    "cost_walls": 0.2034228469144871,
+    "cost_drainage": 0.020755147107802872,
+    "cost_pavement": 0.3729650449413872
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.40477497369192666,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.4630031632652044,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.43195977263126295,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.42762704736078844,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.4353283390288503,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.4094277079307529,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.3926583036335717,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.41987437534398286,
+     "cheaper_share": 1.0
+    }
+   }
+  },
+  "PMGSY central, pavement -20%": {
+   "real_cost_per_km_Rs_M": 9.40954961010048,
+   "real_share": {
+    "cost_earthwork": 0.18021273775882876,
+    "cost_walls": 0.315391217005105,
+    "cost_drainage": 0.03137731545927217,
+    "cost_pavement": 0.40663079958413717
+   },
+   "by_route": {
+    "Access-first": {
+     "ratio_to_real": 0.38581729000894427,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Bypass settlements": {
+     "ratio_to_real": 0.41788774254488537,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Environment-first": {
+     "ratio_to_real": 0.43304517441337353,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Flood-averse": {
+     "ratio_to_real": 0.39411730456109617,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Hand-set": {
+     "ratio_to_real": 0.4131813720686215,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Learned (A1)": {
+     "ratio_to_real": 0.38881453258351506,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Risk-averse": {
+     "ratio_to_real": 0.37995076275853,
+     "cheaper_share": 0.9166666666666666
+    },
+    "Shortest": {
+     "ratio_to_real": 0.39061102200315995,
+     "cheaper_share": 1.0
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,13 @@
+tile,a,b,mean_diff,ci_lo,ci_hi,seed_sd,seeds_a_wins,seeds,n_pairs
+N30_E077,"Learned, transferred from home tile",Hand-set weights,0.079,0.057,0.101,0.007,5,5,531
+N30_E077,"Learned, transferred from home tile",Shortest (distance only),0.198,0.174,0.225,0.009,5,5,531
+N30_E077,"Learned, transferred from home tile","Learned, in-region (ceiling)",0.02,-0.0,0.04,0.02,4,5,531
+N30_E077,"Learned, in-region (ceiling)",Hand-set weights,0.06,0.036,0.084,0.021,5,5,531
+N31_E076,"Learned, transferred from home tile",Hand-set weights,0.072,0.048,0.096,0.027,5,5,549
+N31_E076,"Learned, transferred from home tile",Shortest (distance only),0.16,0.138,0.182,0.017,5,5,549
+N31_E076,"Learned, transferred from home tile","Learned, in-region (ceiling)",-0.024,-0.041,-0.007,0.011,0,5,549
+N31_E076,"Learned, in-region (ceiling)",Hand-set weights,0.096,0.072,0.119,0.03,5,5,549
+N31_E077,"Learned, transferred from home tile",Hand-set weights,-0.049,-0.066,-0.033,0.015,0,5,523
+N31_E077,"Learned, transferred from home tile",Shortest (distance only),0.196,0.167,0.223,0.039,5,5,523
+N31_E077,"Learned, transferred from home tile","Learned, in-region (ceiling)",-0.002,-0.017,0.012,0.012,2,5,523
+N31_E077,"Learned, in-region (ceiling)",Hand-set weights,-0.047,-0.068,-0.027,0.013,0,5,523

@@ -1,0 +1,16 @@
+tile,method,f1,cost_ratio,cost_ratio_alt,len_ratio,lsm_ratio,n
+N31_E078,Calibrated on 10 study-area roads,0.36,0.5,0.51,0.79,0.94,156
+N31_E078,Hand-set weights,0.56,0.41,0.41,0.86,1.21,156
+N31_E078,"Learned, in-region (ceiling)",0.54,0.42,0.4,0.88,1.24,156
+N31_E078,"Learned, transferred from home tile",0.56,0.48,0.48,0.88,1.17,156
+N31_E078,Shortest (distance only),0.19,0.63,0.67,0.7,0.76,156
+N32_E077,Calibrated on 10 study-area roads,0.26,0.67,0.68,0.86,0.82,163
+N32_E077,Hand-set weights,0.27,0.67,0.67,0.92,0.99,163
+N32_E077,"Learned, in-region (ceiling)",0.32,0.64,0.64,0.9,1.12,163
+N32_E077,"Learned, transferred from home tile",0.38,0.66,0.66,0.92,1.12,163
+N32_E077,Shortest (distance only),0.22,0.89,0.91,0.77,0.84,163
+N32_E078,Calibrated on 10 study-area roads,0.21,0.76,0.77,0.88,0.73,147
+N32_E078,Hand-set weights,0.43,0.73,0.73,0.93,0.96,147
+N32_E078,"Learned, in-region (ceiling)",0.46,0.72,0.72,0.91,1.18,147
+N32_E078,"Learned, transferred from home tile",0.46,0.73,0.75,0.92,1.12,147
+N32_E078,Shortest (distance only),0.19,0.82,0.83,0.77,0.77,147

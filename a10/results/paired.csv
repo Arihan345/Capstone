@@ -1,0 +1,5 @@
+a,b,mean_diff,ci_lo,ci_hi,n_pairs,win_rate,folds_a_wins
+Max-ent IRL,Learned RSF (A1),-0.133,-0.208,-0.057,77,0.312,0
+Max-ent IRL,Hand-set weights,-0.05,-0.129,0.032,77,0.403,0
+Max-ent IRL,Shortest (distance only),0.181,0.131,0.241,77,0.701,4
+Learned RSF (A1),Hand-set weights,0.084,0.042,0.126,77,0.623,3

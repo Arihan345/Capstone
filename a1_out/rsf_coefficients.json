@@ -1,0 +1,246 @@
+{
+ "0": {
+  "Learned: terrain": {
+   "slope": -0.092,
+   "landslide risk": 0.298,
+   "near stream": 0.126,
+   "relief": -0.024,
+   "ridge": -0.058,
+   "valley": 0.054
+  },
+  "Learned: terrain, no hazard layer": {
+   "slope": -0.024,
+   "near stream": 0.214,
+   "relief": -0.015,
+   "ridge": -0.065,
+   "valley": 0.044
+  },
+  "Learned: terrain + land cover, no built-up or bare (circularity check)": {
+   "slope": -0.031,
+   "near stream": 0.225,
+   "relief": -0.051,
+   "ridge": -0.048,
+   "valley": 0.036,
+   "landcover 10": -0.237,
+   "landcover 20": 0.0,
+   "landcover 30": -0.11,
+   "landcover 40": -0.157,
+   "landcover 80": -0.14,
+   "landcover 90": 0.0
+  },
+  "Learned: terrain + land cover": {
+   "slope": -0.166,
+   "landslide risk": 0.36,
+   "near stream": 0.076,
+   "relief": 0.011,
+   "ridge": -0.061,
+   "valley": 0.073,
+   "landcover 10": 0.303,
+   "landcover 20": 0.0,
+   "landcover 30": 0.388,
+   "landcover 40": 0.046,
+   "landcover 50": 0.377,
+   "landcover 60": 0.347,
+   "landcover 80": -0.058,
+   "landcover 90": 0.0
+  },
+  "Learned: terrain + land cover, no hazard layer": {
+   "slope": -0.094,
+   "near stream": 0.18,
+   "relief": 0.037,
+   "ridge": -0.079,
+   "valley": 0.067,
+   "landcover 10": 0.412,
+   "landcover 20": 0.0,
+   "landcover 30": 0.465,
+   "landcover 40": 0.074,
+   "landcover 50": 0.394,
+   "landcover 60": 0.325,
+   "landcover 80": -0.026,
+   "landcover 90": 0.0
+  }
+ },
+ "1": {
+  "Learned: terrain": {
+   "slope": -0.087,
+   "landslide risk": 0.132,
+   "near stream": 0.108,
+   "relief": -0.028,
+   "ridge": -0.054,
+   "valley": 0.027
+  },
+  "Learned: terrain, no hazard layer": {
+   "slope": -0.018,
+   "near stream": 0.124,
+   "relief": -0.049,
+   "ridge": -0.052,
+   "valley": 0.028
+  },
+  "Learned: terrain + land cover, no built-up or bare (circularity check)": {
+   "slope": -0.019,
+   "near stream": 0.123,
+   "relief": -0.094,
+   "ridge": -0.036,
+   "valley": 0.014,
+   "landcover 10": -0.269,
+   "landcover 20": -0.151,
+   "landcover 30": -0.127,
+   "landcover 40": -0.189,
+   "landcover 80": -0.109,
+   "landcover 90": 0.0
+  },
+  "Learned: terrain + land cover": {
+   "slope": -0.151,
+   "landslide risk": 0.161,
+   "near stream": 0.058,
+   "relief": 0.005,
+   "ridge": -0.057,
+   "valley": 0.053,
+   "landcover 10": 0.326,
+   "landcover 20": -0.132,
+   "landcover 30": 0.374,
+   "landcover 40": 0.136,
+   "landcover 50": 0.412,
+   "landcover 60": 0.258,
+   "landcover 80": -0.015,
+   "landcover 90": 0.0
+  },
+  "Learned: terrain + land cover, no hazard layer": {
+   "slope": -0.078,
+   "near stream": 0.077,
+   "relief": -0.006,
+   "ridge": -0.059,
+   "valley": 0.059,
+   "landcover 10": 0.414,
+   "landcover 20": -0.181,
+   "landcover 30": 0.426,
+   "landcover 40": 0.158,
+   "landcover 50": 0.434,
+   "landcover 60": 0.258,
+   "landcover 80": -0.003,
+   "landcover 90": 0.0
+  }
+ },
+ "2": {
+  "Learned: terrain": {
+   "slope": -0.163,
+   "landslide risk": 0.087,
+   "near stream": 0.125,
+   "relief": -0.058,
+   "ridge": -0.005,
+   "valley": 0.047
+  },
+  "Learned: terrain, no hazard layer": {
+   "slope": -0.118,
+   "near stream": 0.134,
+   "relief": -0.07,
+   "ridge": -0.002,
+   "valley": 0.055
+  },
+  "Learned: terrain + land cover, no built-up or bare (circularity check)": {
+   "slope": -0.106,
+   "near stream": 0.138,
+   "relief": -0.123,
+   "ridge": 0.02,
+   "valley": 0.03,
+   "landcover 10": -0.293,
+   "landcover 20": -0.133,
+   "landcover 30": -0.152,
+   "landcover 40": -0.255,
+   "landcover 80": -0.047,
+   "landcover 90": 0.0
+  },
+  "Learned: terrain + land cover": {
+   "slope": -0.255,
+   "landslide risk": 0.153,
+   "near stream": 0.069,
+   "relief": -0.013,
+   "ridge": -0.008,
+   "valley": 0.072,
+   "landcover 10": 0.416,
+   "landcover 20": -0.131,
+   "landcover 30": 0.369,
+   "landcover 40": 0.176,
+   "landcover 50": 0.504,
+   "landcover 60": 0.297,
+   "landcover 80": 0.032,
+   "landcover 90": 0.0
+  },
+  "Learned: terrain + land cover, no hazard layer": {
+   "slope": -0.173,
+   "near stream": 0.09,
+   "relief": -0.024,
+   "ridge": -0.008,
+   "valley": 0.088,
+   "landcover 10": 0.437,
+   "landcover 20": -0.151,
+   "landcover 30": 0.356,
+   "landcover 40": 0.164,
+   "landcover 50": 0.5,
+   "landcover 60": 0.272,
+   "landcover 80": 0.03,
+   "landcover 90": 0.0
+  }
+ },
+ "3": {
+  "Learned: terrain": {
+   "slope": -0.082,
+   "landslide risk": 0.113,
+   "near stream": 0.102,
+   "relief": -0.015,
+   "ridge": -0.048,
+   "valley": 0.002
+  },
+  "Learned: terrain, no hazard layer": {
+   "slope": -0.024,
+   "near stream": 0.121,
+   "relief": -0.021,
+   "ridge": -0.047,
+   "valley": 0.008
+  },
+  "Learned: terrain + land cover, no built-up or bare (circularity check)": {
+   "slope": 0.008,
+   "near stream": 0.132,
+   "relief": -0.073,
+   "ridge": -0.025,
+   "valley": -0.012,
+   "landcover 10": -0.351,
+   "landcover 20": -0.13,
+   "landcover 30": -0.219,
+   "landcover 40": -0.241,
+   "landcover 80": -0.136,
+   "landcover 90": 0.0
+  },
+  "Learned: terrain + land cover": {
+   "slope": -0.15,
+   "landslide risk": 0.16,
+   "near stream": 0.056,
+   "relief": 0.027,
+   "ridge": -0.052,
+   "valley": 0.028,
+   "landcover 10": 0.359,
+   "landcover 20": -0.126,
+   "landcover 30": 0.369,
+   "landcover 40": 0.146,
+   "landcover 50": 0.446,
+   "landcover 60": 0.226,
+   "landcover 80": -0.042,
+   "landcover 90": 0.0
+  },
+  "Learned: terrain + land cover, no hazard layer": {
+   "slope": -0.073,
+   "near stream": 0.083,
+   "relief": 0.019,
+   "ridge": -0.052,
+   "valley": 0.036,
+   "landcover 10": 0.368,
+   "landcover 20": -0.151,
+   "landcover 30": 0.362,
+   "landcover 40": 0.13,
+   "landcover 50": 0.438,
+   "landcover 60": 0.217,
+   "landcover 80": -0.039,
+   "landcover 90": 0.0
+  }
+ }
+}

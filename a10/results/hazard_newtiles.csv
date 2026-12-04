@@ -1,0 +1,271 @@
+target,seed,variant,kind,model,test,auc,n_pos
+N32E077,0,14 features,transfer,M0 INV,INV,0.8883668535003847,216
+N32E077,0,14 features,transfer,M0 INV,GSI,0.5617729970326409,1160
+N32E077,0,14 features,transfer,M0 INV,B23,0.7331335887758924,309
+N32E077,0,14 features,transfer,M2 INV+GSI+B23,INV,0.8849763710297835,216
+N32E077,0,14 features,transfer,M2 INV+GSI+B23,GSI,0.7811864320065487,1160
+N32E077,0,14 features,transfer,M2 INV+GSI+B23,B23,0.7451585952579874,309
+N32E077,0,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.877089205549642,216
+N32E077,0,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.8564354767499136,1160
+N32E077,0,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.7252961852923793,309
+N32E077,0,"13 features, no elevation",transfer,M0 INV,INV,0.683874601604572,216
+N32E077,0,"13 features, no elevation",transfer,M0 INV,GSI,0.5368996214059142,1160
+N32E077,0,"13 features, no elevation",transfer,M0 INV,B23,0.4776910297408123,309
+N32E077,0,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.654429058138257,216
+N32E077,0,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7105471707766295,1160
+N32E077,0,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.6087080944561283,309
+N32E077,0,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.6598191491016544,216
+N32E077,0,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.7917190703147939,1160
+N32E077,0,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.6360258261843184,309
+N32E077,1,14 features,transfer,M0 INV,INV,0.8872170018683372,216
+N32E077,1,14 features,transfer,M0 INV,GSI,0.5587626624373273,1160
+N32E077,1,14 features,transfer,M0 INV,B23,0.7419252302344118,309
+N32E077,1,14 features,transfer,M2 INV+GSI+B23,INV,0.8938674579624134,216
+N32E077,1,14 features,transfer,M2 INV+GSI+B23,GSI,0.7775294177836898,1160
+N32E077,1,14 features,transfer,M2 INV+GSI+B23,B23,0.7535718744298157,309
+N32E077,1,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.8836098760451139,216
+N32E077,1,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.859370606094218,1160
+N32E077,1,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.7360623802474752,309
+N32E077,1,"13 features, no elevation",transfer,M0 INV,INV,0.7063441037476645,216
+N32E077,1,"13 features, no elevation",transfer,M0 INV,GSI,0.5538956819809678,1160
+N32E077,1,"13 features, no elevation",transfer,M0 INV,B23,0.49026821468698695,309
+N32E077,1,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.6677876689746125,216
+N32E077,1,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7121559398342372,1160
+N32E077,1,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.6348957583090855,309
+N32E077,1,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.6707608019711007,216
+N32E077,1,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.7914200061940643,1160
+N32E077,1,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.6542745362611455,309
+N32E077,2,14 features,transfer,M0 INV,INV,0.8930473128915265,216
+N32E077,2,14 features,transfer,M0 INV,GSI,0.5631980967972987,1160
+N32E077,2,14 features,transfer,M0 INV,B23,0.7318928677748648,309
+N32E077,2,14 features,transfer,M2 INV+GSI+B23,INV,0.8960586328167931,216
+N32E077,2,14 features,transfer,M2 INV+GSI+B23,GSI,0.7844420853371534,1160
+N32E077,2,14 features,transfer,M2 INV+GSI+B23,B23,0.7625574985835423,309
+N32E077,2,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.8883360923878815,216
+N32E077,2,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.8674506581174264,1160
+N32E077,2,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.7704504267655009,309
+N32E077,2,"13 features, no elevation",transfer,M0 INV,INV,0.6899384547752501,216
+N32E077,2,"13 features, no elevation",transfer,M0 INV,GSI,0.5423587946382891,1160
+N32E077,2,"13 features, no elevation",transfer,M0 INV,B23,0.4967551112519567,309
+N32E077,2,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.6687383228926255,216
+N32E077,2,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7051972270541286,1160
+N32E077,2,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.6245560965303986,309
+N32E077,2,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.6561102239909564,216
+N32E077,2,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.7935683149926084,1160
+N32E077,2,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.6480863930389436,309
+N32E077,3,14 features,transfer,M0 INV,INV,0.8813097593142103,216
+N32E077,3,14 features,transfer,M0 INV,GSI,0.5733254885910162,1160
+N32E077,3,14 features,transfer,M0 INV,B23,0.7429662066779983,309
+N32E077,3,14 features,transfer,M2 INV+GSI+B23,INV,0.891099296626003,216
+N32E077,3,14 features,transfer,M2 INV+GSI+B23,GSI,0.7949117466489306,1160
+N32E077,3,14 features,transfer,M2 INV+GSI+B23,B23,0.7571029356688082,309
+N32E077,3,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.8857260821050978,216
+N32E077,3,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.8616311311609272,1160
+N32E077,3,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.7360939361822084,309
+N32E077,3,"13 features, no elevation",transfer,M0 INV,INV,0.6999876360039564,216
+N32E077,3,"13 features, no elevation",transfer,M0 INV,GSI,0.5560529008492786,1160
+N32E077,3,"13 features, no elevation",transfer,M0 INV,B23,0.4881507303160381,309
+N32E077,3,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.6632624464226837,216
+N32E077,3,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7156221221733347,1160
+N32E077,3,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.6040544303919027,309
+N32E077,3,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.6471111971324148,216
+N32E077,3,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.7947288486929847,1160
+N32E077,3,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.6546693341005195,309
+N32E077,4,14 features,transfer,M0 INV,INV,0.883851247389823,216
+N32E077,4,14 features,transfer,M0 INV,GSI,0.546830553565947,1160
+N32E077,4,14 features,transfer,M0 INV,B23,0.7309757713693066,309
+N32E077,4,14 features,transfer,M2 INV+GSI+B23,INV,0.8786707330475877,216
+N32E077,4,14 features,transfer,M2 INV+GSI+B23,GSI,0.7694996418704594,1160
+N32E077,4,14 features,transfer,M2 INV+GSI+B23,B23,0.7463013646010389,309
+N32E077,4,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.872213602321065,216
+N32E077,4,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.8472950503979714,1160
+N32E077,4,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.7178211130730725,309
+N32E077,4,"13 features, no elevation",transfer,M0 INV,INV,0.6722634355423673,216
+N32E077,4,"13 features, no elevation",transfer,M0 INV,GSI,0.5402074593267164,1160
+N32E077,4,"13 features, no elevation",transfer,M0 INV,B23,0.4784179846926527,309
+N32E077,4,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.6268724585119243,216
+N32E077,4,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7025928578737338,1160
+N32E077,4,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.5992663228755534,309
+N32E077,4,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.6402343314354467,216
+N32E077,4,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.7793000276400207,1160
+N32E077,4,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.6341610934683628,309
+N31E078,0,14 features,transfer,M0 INV,INV,0.9354058932759246,138
+N31E078,0,14 features,transfer,M0 INV,GSI,0.5867645680017795,1666
+N31E078,0,14 features,transfer,M0 INV,B23,0.5706894564376164,155
+N31E078,0,14 features,transfer,M2 INV+GSI+B23,INV,0.9472538488285209,138
+N31E078,0,14 features,transfer,M2 INV+GSI+B23,GSI,0.8222284319547114,1666
+N31E078,0,14 features,transfer,M2 INV+GSI+B23,B23,0.5125821271550659,155
+N31E078,0,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.8754802660562137,138
+N31E078,0,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.883345624984365,1666
+N31E078,0,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.5836180742851047,155
+N31E078,0,"13 features, no elevation",transfer,M0 INV,INV,0.5212194183663654,138
+N31E078,0,"13 features, no elevation",transfer,M0 INV,GSI,0.5095946494983903,1666
+N31E078,0,"13 features, no elevation",transfer,M0 INV,B23,0.6016861795847126,155
+N31E078,0,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.7024657655858136,138
+N31E078,0,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7397016999755491,1666
+N31E078,0,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.5443494870654877,155
+N31E078,0,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.8112539626146968,138
+N31E078,0,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.834264186646352,1666
+N31E078,0,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.5411776478401129,155
+N31E078,1,14 features,transfer,M0 INV,INV,0.9266225743687625,138
+N31E078,1,14 features,transfer,M0 INV,GSI,0.5778940979148168,1666
+N31E078,1,14 features,transfer,M0 INV,B23,0.5702102784501639,155
+N31E078,1,14 features,transfer,M2 INV+GSI+B23,INV,0.9489905379112383,138
+N31E078,1,14 features,transfer,M2 INV+GSI+B23,GSI,0.8219932689768098,1666
+N31E078,1,14 features,transfer,M2 INV+GSI+B23,B23,0.4992985229462036,155
+N31E078,1,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.8792678974629753,138
+N31E078,1,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.8836366223879043,1666
+N31E078,1,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.5656350130377309,155
+N31E078,1,"13 features, no elevation",transfer,M0 INV,INV,0.5035880477321318,138
+N31E078,1,"13 features, no elevation",transfer,M0 INV,GSI,0.5031723255917987,1666
+N31E078,1,"13 features, no elevation",transfer,M0 INV,B23,0.5855093941938776,155
+N31E078,1,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.7406784739330181,138
+N31E078,1,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7333139994129353,1666
+N31E078,1,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.5276243639776713,155
+N31E078,1,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.8145812483395662,138
+N31E078,1,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.8261916587026443,1666
+N31E078,1,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.5477902132520854,155
+N31E078,2,14 features,transfer,M0 INV,INV,0.9214716914130989,138
+N31E078,2,14 features,transfer,M0 INV,GSI,0.5833452829830247,1666
+N31E078,2,14 features,transfer,M0 INV,B23,0.5763868991750235,155
+N31E078,2,14 features,transfer,M2 INV+GSI+B23,INV,0.9521162083583017,138
+N31E078,2,14 features,transfer,M2 INV+GSI+B23,GSI,0.8254637230083457,1666
+N31E078,2,14 features,transfer,M2 INV+GSI+B23,B23,0.5044064614928617,155
+N31E078,2,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.8963661690286641,138
+N31E078,2,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.8881811905501976,1666
+N31E078,2,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.5701331301438832,155
+N31E078,2,"13 features, no elevation",transfer,M0 INV,INV,0.5183471306715197,138
+N31E078,2,"13 features, no elevation",transfer,M0 INV,GSI,0.5000712382962373,1666
+N31E078,2,"13 features, no elevation",transfer,M0 INV,B23,0.5948986480923447,155
+N31E078,2,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.751059768737377,138
+N31E078,2,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7268717594235243,1666
+N31E078,2,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.5274284114673385,155
+N31E078,2,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.828682288719935,138
+N31E078,2,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.8335817922569294,1666
+N31E078,2,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.565654126806584,155
+N31E078,3,14 features,transfer,M0 INV,INV,0.9350544865392725,138
+N31E078,3,14 features,transfer,M0 INV,GSI,0.588505999643349,1666
+N31E078,3,14 features,transfer,M0 INV,B23,0.5741754351298392,155
+N31E078,3,14 features,transfer,M2 INV+GSI+B23,INV,0.9472741934290639,138
+N31E078,3,14 features,transfer,M2 INV+GSI+B23,GSI,0.8134408434124034,1666
+N31E078,3,14 features,transfer,M2 INV+GSI+B23,B23,0.49231833226300453,155
+N31E078,3,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.8726295795761203,138
+N31E078,3,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.8792311287455142,1666
+N31E078,3,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.5150014002046793,155
+N31E078,3,"13 features, no elevation",transfer,M0 INV,INV,0.566817216710685,138
+N31E078,3,"13 features, no elevation",transfer,M0 INV,GSI,0.5285421978898757,1666
+N31E078,3,"13 features, no elevation",transfer,M0 INV,B23,0.6036111248332757,155
+N31E078,3,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.7274822262171619,138
+N31E078,3,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7340740277734371,1666
+N31E078,3,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.5408684483525169,155
+N31E078,3,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.8166394146573623,138
+N31E078,3,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.8226758715403445,1666
+N31E078,3,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.5046871400961397,155
+N31E078,4,14 features,transfer,M0 INV,INV,0.9339281354728455,138
+N31E078,4,14 features,transfer,M0 INV,GSI,0.5910425425913093,1666
+N31E078,4,14 features,transfer,M0 INV,B23,0.5792619670997382,155
+N31E078,4,14 features,transfer,M2 INV+GSI+B23,INV,0.9519294079351339,138
+N31E078,4,14 features,transfer,M2 INV+GSI+B23,GSI,0.8248446392339478,1666
+N31E078,4,14 features,transfer,M2 INV+GSI+B23,B23,0.506007014770538,155
+N31E078,4,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.887137033427129,138
+N31E078,4,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.885788052797565,1666
+N31E078,4,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.5524171178225183,155
+N31E078,4,"13 features, no elevation",transfer,M0 INV,INV,0.5109916328206494,138
+N31E078,4,"13 features, no elevation",transfer,M0 INV,GSI,0.5159838820673752,1666
+N31E078,4,"13 features, no elevation",transfer,M0 INV,B23,0.5896672100643844,155
+N31E078,4,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.7204910816669254,138
+N31E078,4,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7376584630789529,1666
+N31E078,4,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.5444696932272884,155
+N31E078,4,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.820502392150811,138
+N31E078,4,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.8290716731220952,1666
+N31E078,4,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.5204059746916996,155
+N32E078,0,14 features,transfer,M0 INV,INV,0.9289127837514933,18
+N32E078,0,14 features,transfer,M0 INV,GSI,0.5935148923013501,626
+N32E078,0,14 features,transfer,M0 INV,B23,0.5669422043010753,100
+N32E078,0,14 features,transfer,M2 INV+GSI+B23,INV,0.9630002986857826,18
+N32E078,0,14 features,transfer,M2 INV+GSI+B23,GSI,0.888524597203614,626
+N32E078,0,14 features,transfer,M2 INV+GSI+B23,B23,0.5183803763440861,100
+N32E078,0,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.9469461697722567,18
+N32E078,0,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.9246693978973903,626
+N32E078,0,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.6911225529421129,100
+N32E078,0,"13 features, no elevation",transfer,M0 INV,INV,0.8226926523297491,18
+N32E078,0,"13 features, no elevation",transfer,M0 INV,GSI,0.4990456130406404,626
+N32E078,0,"13 features, no elevation",transfer,M0 INV,B23,0.33661290322580645,100
+N32E078,0,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.9162186379928315,18
+N32E078,0,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7321071232264936,626
+N32E078,0,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.29692204301075265,100
+N32E078,0,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.8459429100039646,18
+N32E078,0,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.845779172660808,626
+N32E078,0,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.5661601613281402,100
+N32E078,1,14 features,transfer,M0 INV,INV,0.879144265232975,18
+N32E078,1,14 features,transfer,M0 INV,GSI,0.562065211790168,626
+N32E078,1,14 features,transfer,M0 INV,B23,0.5976411290322581,100
+N32E078,1,14 features,transfer,M2 INV+GSI+B23,INV,0.974537037037037,18
+N32E078,1,14 features,transfer,M2 INV+GSI+B23,GSI,0.8876077845339928,626
+N32E078,1,14 features,transfer,M2 INV+GSI+B23,B23,0.5668279569892474,100
+N32E078,1,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.9464646464646465,18
+N32E078,1,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.925595777265402,626
+N32E078,1,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.6516536531030066,100
+N32E078,1,"13 features, no elevation",transfer,M0 INV,INV,0.7974537037037037,18
+N32E078,1,"13 features, no elevation",transfer,M0 INV,GSI,0.49827265622316125,626
+N32E078,1,"13 features, no elevation",transfer,M0 INV,B23,0.3779032258064516,100
+N32E078,1,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.9373506571087216,18
+N32E078,1,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7304119859837164,626
+N32E078,1,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.3208131720430108,100
+N32E078,1,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.820959595959596,18
+N32E078,1,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.8488383704225984,626
+N32E078,1,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.5621324817553266,100
+N32E078,2,14 features,transfer,M0 INV,INV,0.9318249701314216,18
+N32E078,2,14 features,transfer,M0 INV,GSI,0.5774363169466488,626
+N32E078,2,14 features,transfer,M0 INV,B23,0.6040188172043012,100
+N32E078,2,14 features,transfer,M2 INV+GSI+B23,INV,0.9770758661887694,18
+N32E078,2,14 features,transfer,M2 INV+GSI+B23,GSI,0.8938461901817307,626
+N32E078,2,14 features,transfer,M2 INV+GSI+B23,B23,0.5194623655913979,100
+N32E078,2,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.9421768707482993,18
+N32E078,2,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.9311245171154459,626
+N32E078,2,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.6385583541525377,100
+N32E078,2,"13 features, no elevation",transfer,M0 INV,INV,0.807534348864994,18
+N32E078,2,"13 features, no elevation",transfer,M0 INV,GSI,0.49269341097255137,626
+N32E078,2,"13 features, no elevation",transfer,M0 INV,B23,0.36613575268817206,100
+N32E078,2,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.9246565113500597,18
+N32E078,2,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7224075887182658,626
+N32E078,2,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.3038978494623656,100
+N32E078,2,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.791156462585034,18
+N32E078,2,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.8469265405861937,626
+N32E078,2,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.579414989226474,100
+N32E078,3,14 features,transfer,M0 INV,INV,0.9270459976105138,18
+N32E078,3,14 features,transfer,M0 INV,GSI,0.5959969425263665,626
+N32E078,3,14 features,transfer,M0 INV,B23,0.6185215053763441,100
+N32E078,3,14 features,transfer,M2 INV+GSI+B23,INV,0.9685259856630825,18
+N32E078,3,14 features,transfer,M2 INV+GSI+B23,GSI,0.887411324676217,626
+N32E078,3,14 features,transfer,M2 INV+GSI+B23,B23,0.5547379032258064,100
+N32E078,3,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.9511289116854664,18
+N32E078,3,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.9215995546316208,626
+N32E078,3,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.72188406551107,100
+N32E078,3,"13 features, no elevation",transfer,M0 INV,INV,0.8092517921146954,18
+N32E078,3,"13 features, no elevation",transfer,M0 INV,GSI,0.5171306554673811,626
+N32E078,3,"13 features, no elevation",transfer,M0 INV,B23,0.35572580645161284,100
+N32E078,3,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.9146878733572281,18
+N32E078,3,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7308564361537669,626
+N32E078,3,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.30343413978494627,100
+N32E078,3,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.8636054119667229,18
+N32E078,3,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.8513015084782956,626
+N32E078,3,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.681098099971331,100
+N32E078,4,14 features,transfer,M0 INV,INV,0.9089381720430108,18
+N32E078,4,14 features,transfer,M0 INV,GSI,0.5537849118829228,626
+N32E078,4,14 features,transfer,M0 INV,B23,0.5523588709677418,100
+N32E078,4,14 features,transfer,M2 INV+GSI+B23,INV,0.9628882915173238,18
+N32E078,4,14 features,transfer,M2 INV+GSI+B23,GSI,0.8788121800817615,626
+N32E078,4,14 features,transfer,M2 INV+GSI+B23,B23,0.5260954301075269,100
+N32E078,4,14 features,in-tile CV (ceiling),"union, trained in tile",INV,0.9621053549624978,18
+N32E078,4,14 features,in-tile CV (ceiling),"union, trained in tile",GSI,0.9133363034165741,626
+N32E078,4,14 features,in-tile CV (ceiling),"union, trained in tile",B23,0.6368208080780892,100
+N32E078,4,"13 features, no elevation",transfer,M0 INV,INV,0.8100358422939067,18
+N32E078,4,"13 features, no elevation",transfer,M0 INV,GSI,0.5071026143117249,626
+N32E078,4,"13 features, no elevation",transfer,M0 INV,B23,0.33611559139784947,100
+N32E078,4,"13 features, no elevation",transfer,M2 INV+GSI+B23,INV,0.9144638590203107,18
+N32E078,4,"13 features, no elevation",transfer,M2 INV+GSI+B23,GSI,0.7162776117352022,626
+N32E078,4,"13 features, no elevation",transfer,M2 INV+GSI+B23,B23,0.2849395161290323,100
+N32E078,4,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",INV,0.8431117493617494,18
+N32E078,4,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",GSI,0.8253321947973495,626
+N32E078,4,"13 features, no elevation",in-tile CV (ceiling),"union, trained in tile",B23,0.5900035900256713,100

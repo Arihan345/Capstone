@@ -1,0 +1,34 @@
+[   28s] N32E076 (home): grid (3739, 3183), 701 recorded landslides, 2.7% edge fill masked, elevation p1-p99 440-5494 m
+[   55s] N31_E076: grid (3738, 3216), 1291 recorded landslides, 2.7% edge fill masked, elevation p1-p99 250-2013 m
+[   84s] N31_E077: grid (3767, 3251), 1647 recorded landslides, 4.4% edge fill masked, elevation p1-p99 910-5402 m
+[  111s] N30_E077: grid (3766, 3281), 1453 recorded landslides, 4.2% edge fill masked, elevation p1-p99 264-2725 m
+[  134s] N31_E076 seed 0 done
+[  157s] N31_E076 seed 1 done
+[  179s] N31_E076 seed 2 done
+[  201s] N31_E076 seed 3 done
+[  224s] N31_E076 seed 4 done
+[  250s] N31_E077 seed 0 done
+[  277s] N31_E077 seed 1 done
+[  303s] N31_E077 seed 2 done
+[  330s] N31_E077 seed 3 done
+[  356s] N31_E077 seed 4 done
+[  380s] N30_E077 seed 0 done
+[  403s] N30_E077 seed 1 done
+[  426s] N30_E077 seed 2 done
+[  450s] N30_E077 seed 3 done
+[  473s] N30_E077 seed 4 done
+                                         transfer_auc        in_region_auc        reverse_auc       
+                                                 mean    std          mean    std        mean    std
+target   variant                   model                                                            
+N30_E077 13 features, no elevation FR           0.529  0.022         0.716  0.008       0.461  0.018
+                                   RF           0.587  0.004         0.755  0.009       0.559  0.010
+         14 features               FR           0.553  0.022         0.743  0.007       0.553  0.024
+                                   RF           0.686  0.011         0.804  0.009       0.744  0.018
+N31_E076 13 features, no elevation FR           0.700  0.023         0.802  0.011       0.470  0.017
+                                   RF           0.718  0.011         0.804  0.013       0.563  0.018
+         14 features               FR           0.697  0.022         0.799  0.010       0.473  0.019
+                                   RF           0.778  0.006         0.821  0.012       0.750  0.009
+N31_E077 13 features, no elevation FR           0.488  0.007         0.633  0.010       0.481  0.009
+                                   RF           0.520  0.016         0.641  0.009       0.537  0.020
+         14 features               FR           0.567  0.005         0.683  0.009       0.628  0.008
+                                   RF           0.638  0.007         0.719  0.013       0.729  0.016

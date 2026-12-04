@@ -1,0 +1,22 @@
+{
+ "rates": {
+  "cBase": 10.0,
+  "cEarth": 40.0,
+  "cStruct": 5.0,
+  "cGrade": 150.0,
+  "cHard": 1500.0,
+  "mAnn": 0.2,
+  "rho": 0.1,
+  "rEv": 3.0,
+  "cClose": 1.0,
+  "cUser": 0.05,
+  "kUserGrade": 5.0,
+  "traffic": 1.0,
+  "disc": 0.08,
+  "years": 30
+ },
+ "scenario": null,
+ "rain_delta_logit": 0.0,
+ "exposure_used": true,
+ "note": "Rates are placeholders in relative units; only ratios are meaningful."
+}

@@ -1,0 +1,17 @@
+{
+ "w_slope": 1.179,
+ "w_lsm": 0.887,
+ "w_ridge": 0.091,
+ "w_valley": 0.833,
+ "w_stream": 1.92,
+ "w_relief": 1.971,
+ "w_len": 0.203,
+ "grade_w": 1.81,
+ "soft_grade": 0.094,
+ "hard_grade": 0.4,
+ "hard_w": 16.358,
+ "earth_w": 1.324,
+ "cross_pen": 5.079,
+ "smooth": 1,
+ "nbrs": 8
+}

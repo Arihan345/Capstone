@@ -1,0 +1,7 @@
+a,b,mean_diff,ci_lo,ci_hi,pairs_a_lower
+Risk-averse,Shortest,-1.78,-3.92,-0.15,9
+Risk-averse,Hand-set,0.05,-0.62,0.7,6
+Learned (A1),Hand-set,3.69,1.17,6.58,1
+Hand-set,Real road,-4.12,-9.26,0.48,8
+Risk-averse,Real road,-4.07,-9.79,0.65,7
+Shortest,Real road,-2.29,-7.16,1.69,7

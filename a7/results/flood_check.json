@@ -1,0 +1,10 @@
+{
+ "seasonal_water_cells": 36970,
+ "AUC_index": 0.917756956510001,
+ "AUC_hand_neg": 0.8927470361196883,
+ "AUC_area_near": 0.6050917187970655,
+ "AUC_twi": 0.8549068932701649,
+ "AUC_slope_neg": 0.907208198475703,
+ "share_of_tile_index_gt_0.8": 0.07801676413972766,
+ "note": "weak proxy label: JRC seasonal surface water; index is a screening score, not a flood-depth model"
+}

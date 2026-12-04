@@ -1,0 +1,44 @@
+{
+ "year": "2024_post__2025_post",
+ "scar_cells": 111,
+ "scar_ha": 10.0,
+ "scar_cells_sampled": 111,
+ "control_cells": 111,
+ "hazard_auc": 0.729,
+ "auc_ci_cells": [
+  0.664,
+  0.796
+ ],
+ "auc_ci_blocks": [
+  0.635,
+  0.805
+ ],
+ "mean_hazard_scar": 0.657,
+ "mean_hazard_control": 0.511,
+ "near_inventory_300m_scar": 0.171,
+ "near_inventory_300m_control": 0.045,
+ "scenes": [
+  {
+   "id": "S2B_43SFR_20241117_0_L2A",
+   "date": "2024-11-17T05:50:01.730000Z",
+   "cloud": 0.014136,
+   "box": [
+    31.9,
+    32.5,
+    76.1,
+    76.6
+   ]
+  },
+  {
+   "id": "S2C_43SFR_20251117_0_L2A",
+   "date": "2025-11-17T05:50:13.349000Z",
+   "cloud": 0.006399,
+   "box": [
+    31.9,
+    32.5,
+    76.1,
+    76.6
+   ]
+  }
+ ]
+}

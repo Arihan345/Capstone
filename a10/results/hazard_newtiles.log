@@ -1,0 +1,74 @@
+[   21s] home N32E076 stack (14, 3739, 3183) sites {'INV': 710, 'GSI': 3860, 'B23': 1111} elev p1-p99 [   0. 5462.]
+[   46s] N32E077 stack (14, 3769, 3219) sites {'INV': 216, 'GSI': 1160, 'B23': 309} elev p1-p99 [   0. 5861.]
+[   69s] N32E077 seed 0 done
+[   91s] N32E077 seed 1 done
+[  113s] N32E077 seed 2 done
+[  135s] N32E077 seed 3 done
+[  157s] N32E077 seed 4 done
+[  179s] N31E078 stack (14, 3798, 3286) sites {'INV': 138, 'GSI': 1666, 'B23': 155} elev p1-p99 [   0. 5852.]
+[  203s] N31E078 seed 0 done
+[  226s] N31E078 seed 1 done
+[  249s] N31E078 seed 2 done
+[  272s] N31E078 seed 3 done
+[  296s] N31E078 seed 4 done
+[  318s] N32E078 stack (14, 3800, 3255) sites {'INV': 18, 'GSI': 626, 'B23': 100} elev p1-p99 [   0. 6067.]
+[  337s] N32E078 seed 0 done
+[  355s] N32E078 seed 1 done
+[  372s] N32E078 seed 2 done
+[  390s] N32E078 seed 3 done
+[  408s] N32E078 seed 4 done
+ target                   variant                 kind                  model test   auc    sd  n_pos  seeds
+N31E078 13 features, no elevation in-tile CV (ceiling) union, trained in tile  B23 0.536 0.024    155      5
+N31E078 13 features, no elevation in-tile CV (ceiling) union, trained in tile  GSI 0.829 0.005   1666      5
+N31E078 13 features, no elevation in-tile CV (ceiling) union, trained in tile  INV 0.818 0.007    138      5
+N31E078 13 features, no elevation             transfer                 M0 INV  B23 0.595 0.008    155      5
+N31E078 13 features, no elevation             transfer                 M0 INV  GSI 0.511 0.011   1666      5
+N31E078 13 features, no elevation             transfer                 M0 INV  INV 0.524 0.025    138      5
+N31E078 13 features, no elevation             transfer         M2 INV+GSI+B23  B23 0.537 0.009    155      5
+N31E078 13 features, no elevation             transfer         M2 INV+GSI+B23  GSI 0.734 0.005   1666      5
+N31E078 13 features, no elevation             transfer         M2 INV+GSI+B23  INV 0.728 0.019    138      5
+N31E078               14 features in-tile CV (ceiling) union, trained in tile  B23 0.557 0.026    155      5
+N31E078               14 features in-tile CV (ceiling) union, trained in tile  GSI 0.884 0.003   1666      5
+N31E078               14 features in-tile CV (ceiling) union, trained in tile  INV 0.882 0.010    138      5
+N31E078               14 features             transfer                 M0 INV  B23 0.574 0.004    155      5
+N31E078               14 features             transfer                 M0 INV  GSI 0.586 0.005   1666      5
+N31E078               14 features             transfer                 M0 INV  INV 0.930 0.006    138      5
+N31E078               14 features             transfer         M2 INV+GSI+B23  B23 0.503 0.008    155      5
+N31E078               14 features             transfer         M2 INV+GSI+B23  GSI 0.822 0.005   1666      5
+N31E078               14 features             transfer         M2 INV+GSI+B23  INV 0.950 0.002    138      5
+N32E077 13 features, no elevation in-tile CV (ceiling) union, trained in tile  B23 0.645 0.010    309      5
+N32E077 13 features, no elevation in-tile CV (ceiling) union, trained in tile  GSI 0.790 0.006   1160      5
+N32E077 13 features, no elevation in-tile CV (ceiling) union, trained in tile  INV 0.655 0.012    216      5
+N32E077 13 features, no elevation             transfer                 M0 INV  B23 0.486 0.008    309      5
+N32E077 13 features, no elevation             transfer                 M0 INV  GSI 0.546 0.009   1160      5
+N32E077 13 features, no elevation             transfer                 M0 INV  INV 0.690 0.013    216      5
+N32E077 13 features, no elevation             transfer         M2 INV+GSI+B23  B23 0.614 0.015    309      5
+N32E077 13 features, no elevation             transfer         M2 INV+GSI+B23  GSI 0.709 0.005   1160      5
+N32E077 13 features, no elevation             transfer         M2 INV+GSI+B23  INV 0.656 0.017    216      5
+N32E077               14 features in-tile CV (ceiling) union, trained in tile  B23 0.737 0.020    309      5
+N32E077               14 features in-tile CV (ceiling) union, trained in tile  GSI 0.858 0.007   1160      5
+N32E077               14 features in-tile CV (ceiling) union, trained in tile  INV 0.881 0.007    216      5
+N32E077               14 features             transfer                 M0 INV  B23 0.736 0.006    309      5
+N32E077               14 features             transfer                 M0 INV  GSI 0.561 0.010   1160      5
+N32E077               14 features             transfer                 M0 INV  INV 0.887 0.004    216      5
+N32E077               14 features             transfer         M2 INV+GSI+B23  B23 0.753 0.007    309      5
+N32E077               14 features             transfer         M2 INV+GSI+B23  GSI 0.782 0.009   1160      5
+N32E077               14 features             transfer         M2 INV+GSI+B23  INV 0.889 0.007    216      5
+N32E078 13 features, no elevation in-tile CV (ceiling) union, trained in tile  B23 0.596 0.049    100      5
+N32E078 13 features, no elevation in-tile CV (ceiling) union, trained in tile  GSI 0.844 0.010    626      5
+N32E078 13 features, no elevation in-tile CV (ceiling) union, trained in tile  INV 0.833 0.028     18      5
+N32E078 13 features, no elevation             transfer                 M0 INV  B23 0.354 0.018    100      5
+N32E078 13 features, no elevation             transfer                 M0 INV  GSI 0.503 0.009    626      5
+N32E078 13 features, no elevation             transfer                 M0 INV  INV 0.809 0.009     18      5
+N32E078 13 features, no elevation             transfer         M2 INV+GSI+B23  B23 0.302 0.013    100      5
+N32E078 13 features, no elevation             transfer         M2 INV+GSI+B23  GSI 0.726 0.007    626      5
+N32E078 13 features, no elevation             transfer         M2 INV+GSI+B23  INV 0.921 0.010     18      5
+N32E078               14 features in-tile CV (ceiling) union, trained in tile  B23 0.668 0.037    100      5
+N32E078               14 features in-tile CV (ceiling) union, trained in tile  GSI 0.923 0.007    626      5
+N32E078               14 features in-tile CV (ceiling) union, trained in tile  INV 0.950 0.008     18      5
+N32E078               14 features             transfer                 M0 INV  B23 0.588 0.027    100      5
+N32E078               14 features             transfer                 M0 INV  GSI 0.577 0.019    626      5
+N32E078               14 features             transfer                 M0 INV  INV 0.915 0.022     18      5
+N32E078               14 features             transfer         M2 INV+GSI+B23  B23 0.537 0.022    100      5
+N32E078               14 features             transfer         M2 INV+GSI+B23  GSI 0.887 0.005    626      5
+N32E078               14 features             transfer         M2 INV+GSI+B23  INV 0.969 0.007     18      5

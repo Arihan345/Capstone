@@ -1,0 +1,8 @@
+# GSI "Probable Landslide Sites in Himachal Pradesh" (KMZ + inventory PDF, 2021) and GSI Special Publication 107 (2016)
+Loaded by `a10/a10_gsi_load.py` into `data/raw/gsi_hp/gsi_probable_sites.gpkg` (17,120 polygons; fields: lulc, landform, district, toposheet, material_t, landslide_ type, area_m2). Not used by any model yet.
+- Coverage: all 12 districts, including Kinnaur (1,596) and Lahaul and Spiti (about 2,285), which our current inventory (6,535 rows) does not contain at all.
+- Overlap with our inventory: 7,855 polygons have one of our points within 500 m; 9,265 are new (7,823 farther than 1 km).
+- Types: 13,095 slides, 394 falls; material rock 7,892, debris 5,123, colluvium 332; 12.5 percent are on "extensive cut slope" (road cuts, a reporting bias). Median polygon area 667 m2.
+- Out-of-source check of the current hazard map (qgis/layers/hazard_susceptibility.tif, study tile N32 E076, controls within about 10 km): GSI polygons that overlap our inventory AUC 0.785 (n=1,270); NEW polygons >500 m from any of our points AUC 0.602 (n=2,456); excluding cut slopes 0.599. So the 0.83 spatial-CV skill does not carry to new sites; part of it is inventory reporting bias towards roads.
+- Caveats: "probable" sites are interpreted from imagery, not field verified; the licence and relation to our inventory's publisher are not recorded; the map used here is the home-tile map, not a per-quadrant held-out map.
+- GSI SP 107 (Landslide Compendium of NW Himalayas): Chapter 4 covers HP incl. corridor susceptibility along Kangra-Dharmshala-Dalhousie road (4.2.7) and post-disaster events, Annexure I inventory of major landslides. Body text of chapter 4 did not extract cleanly (font encoding); needs page-image reading.

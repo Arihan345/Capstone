@@ -1,0 +1,20 @@
+[   13s] twin ready; scenario baseline | protected cells 2194157 | people in tile 1335714
+0 Hand-set dev 387->117 m  Rmin 21->27  cost 352.60->378.90  len 4.75->4.71
+0 Learned (A1) dev 271->93 m  Rmin 21->21  cost 334.22->393.06  len 4.92->4.82
+0 Risk-averse dev 798->197 m  Rmin 48->26  cost 446.22->443.24  len 4.54->4.72
+1 Hand-set dev 2921->2358 m  Rmin 36->22  cost 868.65->899.84  len 5.33->5.41
+1 Learned (A1) dev 2299->2332 m  Rmin 21->25  cost 552.69->549.20  len 5.62->5.54
+1 Risk-averse dev 2670->2156 m  Rmin 48->26  cost 883.30->889.74  len 4.93->5.11
+2 Hand-set dev 483->292 m  Rmin 48->24  cost 263.19->243.00  len 6.04->6.06
+2 Learned (A1) dev 161->161 m  Rmin 47->46  cost 188.61->179.47  len 5.68->5.63
+2 Risk-averse dev 523->273 m  Rmin 48->45  cost 297.12->303.34  len 5.73->5.80
+3 Hand-set dev 4680->4422 m  Rmin 22->20  cost 1104.03->1066.11  len 6.41->6.40
+3 Learned (A1) dev 3387->3440 m  Rmin 21->32  cost 944.20->1048.31  len 12.12->11.99
+3 Risk-averse dev 4247->3414 m  Rmin 21->22  cost 1117.88->1146.41  len 5.54->5.88
+4 Hand-set dev 136->57 m  Rmin 48->43  cost 278.42->395.29  len 6.52->6.37
+4 Learned (A1) dev 350->226 m  Rmin 23->27  cost 463.04->477.50  len 6.48->6.40
+4 Risk-averse dev 630->416 m  Rmin 21->25  cost 364.60->361.33  len 6.02->5.98
+5 Hand-set dev 1331->931 m  Rmin 21->38  cost 436.21->543.98  len 7.31->7.28
+5 Learned (A1) dev 1999->1871 m  Rmin 21->21  cost 639.35->824.85  len 9.12->8.96
+5 Risk-averse dev 1822->1488 m  Rmin 48->24  cost 560.41->685.05  len 7.06->6.93
+{'n': 18, 'share_cost_improved': 0.3333333333333333, 'share_landslide_risk_improved': 0.3333333333333333, 'share_flood_exposure_improved': 0.7777777777777778, 'share_closure_resilience_improved': 0.16666666666666666, 'share_environment_improved': 0.2777777777777778, 'median_dev_s1': 1064.6683577783563, 'median_dev_s2': 673.5925056997243, 'median_rmin_s1': 22.42726989639327, 'median_rmin_s2': 25.457627470013954, 'median_cost_ratio': 1.0283778466131657, 'median_len_ratio': 0.9920388119313388}

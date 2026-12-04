@@ -1,0 +1,60 @@
+[   13s] twin ready; scenario baseline | protected cells 2194157 | people in tile 1335714
+0 0 done
+0 1 done
+0 2 done
+0 3 done
+0 4 done
+0 5 done
+1 0 done
+1 1 done
+1 2 done
+1 3 done
+1 4 done
+1 5 done
+2 0 done
+2 1 done
+2 2 done
+2 3 done
+2 4 done
+2 5 done
+3 0 done
+3 1 done
+3 2 done
+3 3 done
+3 4 done
+3 5 done
+{
+ "Hand-set": {
+  "n": 24,
+  "cost_ratio_median": 0.4173724416795894,
+  "cheaper_share": 1.0,
+  "risk_lower_share": 0.9583333333333334,
+  "flood_lower_share": 0.5,
+  "people_lower_share": 0.9583333333333334,
+  "dev_median": 1353.437549035294,
+  "real_dev_median": 14.382658467641182,
+  "beats_real_on_all": 0.0
+ },
+ "Learned (A1)": {
+  "n": 24,
+  "cost_ratio_median": 0.48253141558800017,
+  "cheaper_share": 0.9583333333333334,
+  "risk_lower_share": 0.9166666666666666,
+  "flood_lower_share": 0.2916666666666667,
+  "people_lower_share": 0.9166666666666666,
+  "dev_median": 1468.8655479850827,
+  "real_dev_median": 14.382658467641182,
+  "beats_real_on_all": 0.0
+ },
+ "Risk-averse": {
+  "n": 24,
+  "cost_ratio_median": 0.5226068111141899,
+  "cheaper_share": 0.9166666666666666,
+  "risk_lower_share": 1.0,
+  "flood_lower_share": 0.8333333333333334,
+  "people_lower_share": 1.0,
+  "dev_median": 1500.5465989550971,
+  "real_dev_median": 14.382658467641182,
+  "beats_real_on_all": 0.0
+ }
+}

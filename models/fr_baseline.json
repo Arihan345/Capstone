@@ -1,0 +1,14 @@
+{
+ "FR, 10 classes": {
+  "auc_mean": 0.835,
+  "auc_sd_over_seeds": 0.009
+ },
+ "FR, 10 classes, RANDOM split": {
+  "auc_mean": 0.85,
+  "auc_sd_over_seeds": 0.015
+ },
+ "FR, 5 classes": {
+  "auc_mean": 0.834,
+  "auc_sd_over_seeds": 0.008
+ }
+}

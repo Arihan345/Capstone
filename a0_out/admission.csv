@@ -1,0 +1,5 @@
+block,layers,baseline_auc,seed_sd,mean_gain,gain_sd,seeds_positive,admitted
+landcover,8,0.8498,0.0437,-0.0,0.0031,2,False
+soil,6,0.8498,0.0437,0.0145,0.0177,4,False
+geology,6,0.8498,0.0437,0.0036,0.0056,4,False
+water,1,0.8498,0.0437,0.0163,0.0178,4,False
