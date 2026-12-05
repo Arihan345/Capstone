@@ -63,8 +63,22 @@ Real roads cost Rs 15.9 / 7.9 / 7.1 M per km (median, N31E078 / N32E077 / N32E07
 Lifecycle (A2 base rates, 30 years, 8%): learned-transferred routes cost 0.34 / 0.47 / 0.63 of the real road, and beat it on 98% / 90% / 84% of trips. The Shortest route is 1.4-2.0 times dearer than the real road (it is cheaper in length but cuts across steep ground); it wins only 22-28% of trips. Repair plus closure is 5-9% of lifecycle cost for learned routes and 1-2% for Shortest.
 Caveats: (1) the lifecycle build term uses the earthwork-index model calibrated on the home tile, and it gives much lower ratios (0.2-0.6) than the section-based cost (0.5-0.7) in steep terrain, so read it as the direction of the result, not the size; (2) learned routes are 3-17% more hazardous than the real roads on the home-tile hazard map, i.e. the router copies where roads go, and does not avoid hazard better than existing engineers did; the saving comes from cost, not safety; (3) real roads include hairpins and legacy alignments with unknown standard, so a ratio below 1 is not proof of a better design.
 
+## Integrated planning twin on the new tiles (a7/twin_tile.py, a7/twin_tile_analyse.py; added 2026-12-05)
+Six-objective twin (cost, landslide risk, flood exposure, closure resilience, environment, people served), NSGA-II (population 32, 12 generations) and the five placeholder stakeholder picks, run in a road-dense 0.3 degree window of each new tile (N32E077 window at 77.07 E, 32.02 N; N31E078 at 78.17 E, 31.37 N; N32E078 at 78.62 E, 32.07 N). 6 real-road pairs per tile, 6 to 16 km, windiest first.
+Set-up: hazard = Random Forest trained on the home-tile inventory (a5 cache, 14 terrain features), applied without any target landslide record. Road preference (RSF) fitted in a second window of the same tile that does not overlap the test window (7,000 to 7,300 road cells). Flood = screening index, land cover = WorldCover, population = WorldPop, protected areas = OSM HP extract. Baseline rain only (the rain model is not tested in Lahaul and Spiti). Costs are A2 placeholder relative units.
+| Measure | Home | N32E077 | N31E078 | N32E078 |
+|---|---|---|---|---|
+| Real road dominated by the front (pairs) | 0/6 | 0/6 | 0/6 | 0/6 |
+| Presets dominated (share) | 0.15 | 0.33 | 0.06 | 0.33 |
+| Cheapest front route, cost / real road (median) | 0.37 | 0.27 | 0.18 | 0.47 |
+| Lowest-risk front route, risk / real road (median) | 0.60 | 0.65 | 0.78 | 0.62 |
+| Weight space won by the top route (mean share of 5,000 Dirichlet draws) | 0.38 | 0.49 | 0.38 | 0.56 |
+| Equal weights pick the most robust route (pairs) | 3/6 | 5/6 | 5/6 | 5/6 |
+| Distinct routes picked by the five placeholder stakeholders (mean) | 2.2 | 2.0 | 2.0 | 1.7 |
+Reading: in all 24 pairs the real road is not on or above the front, and both the cheapest and the lowest-risk front routes beat it. The weights matter less than in the home area (one route wins 38 to 56% of weight space). Caveats: relative units on placeholder rates; real roads include legacy alignments; the hazard map comes from the home tile; in the N32E078 window there are about 120 people and no mapped protected area, so the people-served and environment objectives carry almost no information there. Files: a7/results/twin_report_<tile>.json, twin_tile_<tile>_summary.csv, twin_tiles_summary.csv/json, twin_tiles_pairs.csv. In the console the three regions appear in the Integrated tab's "Scenario or region" selector (a7/a7_export.py adds them to site/twin_data.json).
+
 ## Not done
 - Edge tiles (about 5% of HP): N32E075, N33E076, N30E076, N31E075 are not downloaded (`python3 fetch_hp_full.py --edges` on the Mac).
 - A rain input for the cold-desert tiles (monsoon rainfall is low in Spiti and Lahaul; the rain-driven part of hazard is not tested there).
-- Pareto/stakeholder routing (A6) and the planning twin on the new tiles; only the hazard rasters exist.
+- Pareto/stakeholder routing in whole-tile or corridor-level windows (the twin runs in one 0.3 degree window per tile) and rain-scaled scenarios for the new tiles.
 - Real hill-road BoQs and located damage records for any tile outside the home area; stakeholder weights remain placeholders.

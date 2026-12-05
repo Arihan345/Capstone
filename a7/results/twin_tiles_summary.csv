@@ -1,0 +1,5 @@
+tile,pairs,front,presets_dominated_share,real_dominated,min_cost_ratio,min_risk_ratio,top_share,routes_gt5pct,equal_is_top,knee_is_top,critic_is_top,placeholder_distinct,planner_cost_ratio,planner_risk_ratio
+N32E076 (home),6,32.0,0.146,0,0.372,0.6,0.378,4.5,3,1,4,2.167,0.384,0.635
+N32E077,6,32.0,0.333,0,0.274,0.652,0.489,3.667,5,2,2,2.0,0.276,0.73
+N31E078,6,32.0,0.062,0,0.176,0.78,0.382,4.667,5,1,1,2.0,0.186,0.78
+N32E078,6,32.0,0.333,0,0.47,0.617,0.562,4.167,5,3,3,1.667,0.488,0.617

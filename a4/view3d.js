@@ -64,7 +64,7 @@ function t3dSetLive(A,B,routes,scName,hzFn){var out=[],has=routes.some(function(
   routes.forEach(function(r){var path=r.pts.map(function(q){return t3dUtmLL(q[0],q[1])}),m=r.metrics||{};
     out.push({k:(has?r.method==='Learned (A1)':out.length===0)?'pick':r.method,name:r.method,col:css(({'Shortest':'--c-short','Hand-set weights':'--c-hand','Learned (A1)':'--c-learn','Lifecycle-optimal (A2)':'--c-life','Blend 50%':'--c-blend','Climate-robust':'--c-robust'})[r.method]||'--accent'),path:path,info:{},cost:(m.cost&&m.cost.total),hzv:hzFn?r.pts.map(function(q){return hzFn(q[0],q[1])}):null})});
   V3.live={routes:out,sc:scName,stamp:Date.now(),ends:[t3dUtmLL(A[0],A[1]),t3dUtmLL(B[0],B[1])]};V3.drive.on=false;V3.drive.d=0;V3.drive.cam=null}
-function t3dSets(){if(V3.live)return V3.live.routes.slice();var R=twRep(),P=R.pairs[twS.pair],pi=twPick(P.front,twWeights()),L=[];
+function t3dSets(){if(V3.live)return V3.live.routes.filter(function(r){return V3.show['L:'+r.name]!==false});var R=twRep(),P=R.pairs[twS.pair],pi=twPick(P.front,twWeights()),L=[];
   if(V3.show.real)L.push({k:'real',name:'Existing road',col:css('--c-real'),path:P.real.path,info:P.real.info,cost:P.real.f.cost});
   if(V3.show.pick)L.push({k:'pick',name:'Chosen ('+(twS.custom?'custom':twS.who)+')',col:css('--accent'),path:P.front[pi].path,info:P.front[pi].info,cost:P.front[pi].f.cost});
   ['Hand-set','Learned (A1)','Shortest'].forEach(function(n){if(V3.show[n]&&P.presets[n])L.push({k:n,name:n,col:css(n==='Hand-set'?'--c-hand':n==='Learned (A1)'?'--c-learn':'--c-short'),path:P.presets[n].path,info:P.presets[n].info,cost:P.presets[n].f.cost})});return L}
@@ -111,7 +111,7 @@ function t3dBuild(){if(V3.ui)return;V3.ui=true;twBuild();var R=twRep();
   $('v3Who').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;twS.who=b.dataset.w;twS.custom=null;document.querySelectorAll('#v3Who button').forEach(function(x){x.setAttribute('aria-pressed',String(x===b))});t3dDraw()});
   var sh=[['real','Existing road'],['pick','Chosen route'],['Hand-set','Hand-set'],['Learned (A1)','Learned (A1)'],['Shortest','Shortest']];
   $('v3Show').innerHTML=sh.map(function(x){return '<button type="button" class="chip" data-s="'+x[0]+'" aria-pressed="'+!!V3.show[x[0]]+'">'+x[1]+'</button>'}).join('');
-  $('v3Show').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;V3.show[b.dataset.s]=!V3.show[b.dataset.s];b.setAttribute('aria-pressed',V3.show[b.dataset.s]);t3dDraw()});
+  $('v3Show').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;var k=b.dataset.s,cur=k.indexOf('L:')===0?V3.show[k]!==false:!!V3.show[k];V3.show[k]=!cur;b.setAttribute('aria-pressed',!cur);t3dDraw()});
   $('v3Mode').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;V3.mode=b.dataset.m;if(!t3dInit())return;t3dApplyMode();t3dSyncUI()});
   $('v3Rc').addEventListener('click',function(e){var b=e.target.closest('button');if(!b)return;V3.rc=b.dataset.r;t3dSyncUI();if(V3.dem)t3dDraw()});
   $('v3Kml').addEventListener('click',t3dKml);
@@ -131,7 +131,8 @@ function t3dApplyMode(quiet){var T=THREE;if(V3.mode==='sat'){if(V3.sat&&V3.sat.t
 function t3dFull(on){V3.full=on;$('v3box').classList.toggle('full',on);document.body.style.overflow=on?'hidden':'';$('v3bar').hidden=!on;$('v3p2').hidden=!on;if(!on){V3.drive.on=false;$('v3hud').hidden=true;if(V3.routes)t3dDraw()}V3.need=true;setTimeout(function(){V3.need=true;t3dProfileDraw(on&&V3.drive.d?V3.drive.d:undefined)},60);t3dSyncUI()}
 function t3dSyncUI(){['v3Mode','oMode'].forEach(function(id){document.querySelectorAll('#'+id+' button').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.m===V3.mode))})});['v3Rc','oRc'].forEach(function(id){document.querySelectorAll('#'+id+' button').forEach(function(x){x.setAttribute('aria-pressed',String(x.dataset.r===V3.rc))})});
   document.querySelectorAll('#oDet button').forEach(function(x){x.setAttribute('aria-pressed',String(+x.dataset.s===V3.detail))});$('oDrive').textContent=V3.drive.on?'Pause':'Drive the route';$('v3Drive').textContent=V3.drive.on?'Pause drive':'Drive the route (full screen)'}
-function t3dLiveBar(){var b=$('v3LiveBar');if(!b)return;b.hidden=!V3.live;b.style.display=V3.live?'':'none';if(V3.live)$('v3LiveSc').textContent=V3.live.sc;['v3Pair','v3Who','v3Show'].forEach(function(i){var e=$(i);if(e&&e.parentNode)e.parentNode.style.display=V3.live?'none':''})}
+function t3dLiveBar(){var b=$('v3LiveBar');if(!b)return;b.hidden=!V3.live;b.style.display=V3.live?'':'none';if(V3.live)$('v3LiveSc').textContent=V3.live.sc;['v3Pair','v3Who'].forEach(function(i){var e=$(i);if(e&&e.parentNode)e.parentNode.style.display=V3.live?'none':''});t3dShowChips()}
+function t3dShowChips(){var el=$('v3Show');if(!el)return;if(!V3.showHtml)V3.showHtml=el.innerHTML;if(V3.live){el.innerHTML=V3.live.routes.map(function(r){return '<button type="button" class="chip" data-s="L:'+esc(r.name)+'" aria-pressed="'+(V3.show['L:'+r.name]!==false)+'"><span class="sw" style="background:'+r.col+';width:10px;height:10px;border-radius:3px;display:inline-block"></span>'+esc(r.name)+'</button>'}).join('')}else if(V3.showHtml){el.innerHTML=V3.showHtml;[].forEach.call(el.children,function(b){b.setAttribute('aria-pressed',!!V3.show[b.dataset.s])})}}
 
 /* ---------- pick A and B on the terrain, then route (uses the same five routers as the 2D "plan any two points") ---------- */
 V3.pk={on:false,A:null,B:null,busy:false,g:null};

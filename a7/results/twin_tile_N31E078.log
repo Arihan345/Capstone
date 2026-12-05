@@ -1,0 +1,17 @@
+[    1s] home-tile hazard RF trained on 2804 samples
+[    1s] window B (evaluate) (8807, np.float64(78.17), np.float64(31.37)) window A (fit road preference) (7512, np.float64(78.52), np.float64(31.67))
+[   24s] twin ready: N31E078 | window (np.float64(78.17), np.float64(31.37), np.float64(78.47), np.float64(31.67)) | protected cells 136711 | people 30684 | benchmark trips 60 | RSF used cells 7303
+[   24s] 6 pairs; 40 winding
+[   37s] pair 0: real road 8.0 km; front 32; presets dominated 3/8; real road dominated False; distinct picks 2
+[   53s] pair 1: real road 10.0 km; front 32; presets dominated 0/8; real road dominated False; distinct picks 2
+[   68s] pair 2: real road 8.7 km; front 32; presets dominated 0/8; real road dominated False; distinct picks 2
+[   87s] pair 3: real road 14.1 km; front 32; presets dominated 0/8; real road dominated False; distinct picks 3
+[  106s] pair 4: real road 11.2 km; front 32; presets dominated 0/8; real road dominated False; distinct picks 1
+[  120s] pair 5: real road 12.8 km; front 32; presets dominated 0/8; real road dominated False; distinct picks 2
+      tile  pair  real_km  front  presets_dominated  presets  real_dominated  distinct_picks
+0  N31E078     0      8.0     32                  3        8           False               2
+1  N31E078     1     10.0     32                  0        8           False               2
+2  N31E078     2      8.7     32                  0        8           False               2
+3  N31E078     3     14.1     32                  0        8           False               3
+4  N31E078     4     11.2     32                  0        8           False               1
+5  N31E078     5     12.8     32                  0        8           False               2
